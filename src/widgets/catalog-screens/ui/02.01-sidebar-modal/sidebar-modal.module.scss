@@ -1,0 +1,55 @@
+.modal {
+    background: $gray-light-color;
+    padding: 42px 16px 16px;
+    
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.header {
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.header_title {
+    @include font-tthoves-medium(24px, 1);
+    letter-spacing: -.03em;
+    color: $black-color;
+}
+
+.header_close {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+
+    svg {
+        width: 100%;
+        height: 100%;
+        stroke: $black-color;
+    }
+}
+
+.content {
+    margin-top: 32px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+@include darkThemeActive {
+    .modal {
+        background: $black-light-color;
+    }
+    .header_title {
+        color: $gray-color;
+    }
+    .header_close {
+        svg {
+            stroke: $gray-color;
+        }
+    }
+}

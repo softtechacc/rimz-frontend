@@ -1,0 +1,65 @@
+@include darkThemeActive {
+    .help a {
+        color: $gray-color;
+    }
+}
+
+.root {
+    padding: 21px 0 142px;
+}
+
+.wrapper_left {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.wrapper_right {
+    margin-top: 62px;
+}
+
+.help {
+    padding-left: 10px;
+    @include font-tthoves-medium(14px, 1.2, -.02em, $gray-darken-color);
+
+    a {
+        color: $black-color;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+@include screen-lg {
+    .root {
+        padding-top: 31px;
+    }
+
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .wrapper_left {
+        width: calc(100% - 410px);
+    }
+
+    .wrapper_right {
+        margin-top: 0;
+        width: 380px;
+    }
+}
+
+@include screen-xl {
+    .wrapper_left {
+        width: calc(100% - 430px);
+    }
+    .wrapper_right {
+        width: 400px;
+    }
+}
+
+@include screen-xxl {
+    .wrapper_left {
+        max-width: calc(100% - 488px);
+    }
+}

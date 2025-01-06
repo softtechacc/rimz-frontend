@@ -1,0 +1,47 @@
+.view360 {
+}
+
+.bodyPalette,
+.wheelPalette {
+    display: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+.bodyPalette {
+    left: 60px;
+}
+
+.wheelPalette {
+    right: 60px;
+}
+
+.viewEngine {
+    height: 250px;
+    width: 100%;
+}
+
+@include screen-md {
+    .bodyPalette,
+    .wheelPalette {
+        display: flex;
+    }
+
+    .viewEngine {
+        height: 400px;
+
+        [data-image-view] {
+            height: 500px;
+        }
+    }
+}
+
+@include screen-lg {
+    @include -screenHeight(600px) {
+        .viewEngine {
+            height: 320px;
+        }
+    }
+}

@@ -1,0 +1,90 @@
+.root {
+    padding-bottom: 79%;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+    position: relative;
+    overflow: hidden;
+}
+
+.wheel {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 175px;
+    height: 175px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-position: center;
+        object-fit: contain;
+        animation: rotationWheel 10s linear infinite;
+    }
+
+    p {
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 100%;
+        transform: translateY(16px);
+        text-align: center;
+
+        @include font-tthoves-medium(16px, 1.2, normal, $black-color);
+        animation: flickLoader 1.5s linear infinite;
+    }
+}
+
+.view {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 7%);
+    }
+    .wheel {
+        p {
+            color: $gray-color;
+        }
+    }
+}
+
+@keyframes rotationWheel {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes flickLoader {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@include screen-lg {
+    .root {
+        padding-bottom: 0;
+        height: 700px;
+    }
+}
+
+@include screen-xl {
+    .root {
+        height: auto;
+        flex-grow: 1;
+    }
+}

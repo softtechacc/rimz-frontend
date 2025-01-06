@@ -1,0 +1,151 @@
+$rotateAnimation: rotation 8s linear infinite;
+
+.root {
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    background: $gray-color;
+    max-height: 100vh;
+    overflow: hidden;
+
+    &.started {
+        .clipPath {
+            animation: clipPath 3.8s linear forwards;
+        }
+        .wheel {
+            &_rim {
+                &.opacity_1 {
+                    animation:
+                        $rotateAnimation,
+                        opacity 800ms linear 3.8s forwards;
+                }
+
+                &.opacity_2 {
+                    animation:
+                        $rotateAnimation,
+                        opacity 800ms linear 4.3s forwards;
+                }
+            }
+        }
+        .title {
+            animation: opacity 600ms linear 4.2s alternate-reverse forwards;
+        }
+    }
+}
+
+.main {
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+.main_container {
+    min-height: 100vh;
+    background: #0b0b0b;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+
+    @include font-tthoves-medium(42px, 1, -0.04em);
+}
+
+.title {
+    @include textGradient(
+        linear-gradient(170deg, $gray-color, rgba($gray-color, 0%) 200%)
+    );
+}
+
+.percentage {
+    width: 2.3em;
+    text-align: right;
+}
+
+.wheel {
+    width: 9.5em;
+    height: 9.5em;
+    position: relative;
+
+    &_rim {
+        position: absolute;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        object-fit: contain;
+        object-position: center;
+
+        animation: $rotateAnimation;
+
+        &.opacity_1,
+        &.opacity_2 {
+            opacity: 0;
+        }
+    }
+}
+
+.clipPath {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+
+.exit {
+    max-height: 100vh;
+
+    .main {
+        max-height: 100vh;
+    }
+}
+
+.exitActive {
+    max-height: 0;
+    transition: max-height 1000ms ease-in-out;
+
+    .main {
+        max-height: 0;
+        transition: max-height 850ms ease-in-out;
+    }
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes clipPath {
+    0% {
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+    100% {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+
+@keyframes opacity {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@include -screen-lg {
+    .main_container {
+        font-size: 30px;
+    }
+}
+
+@include -screen-sm {
+    .main_container {
+        font-size: 18px;
+    }
+}

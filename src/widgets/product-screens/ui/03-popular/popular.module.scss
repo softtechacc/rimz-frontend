@@ -1,0 +1,41 @@
+.root {
+    padding: 31px 0 142px;
+}
+
+.title {
+    @include font-tthoves-medium(32px, 1, -0.04em, $black-color);
+}
+
+.list {
+    margin-top: 32px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.swiper {
+    margin-top: 32px;
+}
+
+.swiper_slide {
+    width: 268px;
+}
+
+@include screen-sm {
+    .product {
+        font-size: 20px;
+    }
+}
+
+@include screen-md {
+    .product {
+        font-size: 12px;
+    }
+}
+
+@include screen-lg {
+    .root {
+        padding: 46px 0 142;
+    }
+}

@@ -1,0 +1,69 @@
+@include darkThemeActive {
+    .select_container {
+        background: #181818;
+
+        [data-select='value'] {
+            color: $gray-color;
+        }
+    }
+    .select_dropdown {
+        background: #181818;
+
+        [data-select='option'] {
+            color: $gray-color;
+
+            &:hover {
+                background: darken(#181818, 5%);
+            }
+        }
+    }
+}
+.root {
+    padding-top: 26px;
+}
+.fields {
+    margin: 20px auto 0;
+    max-width: 1010px;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+}
+.fields_container {
+    background: rgba($black-color, 5%);
+}
+.fields_dropdown {
+    background: #eceaec;
+
+    > div {
+        padding: 0px;
+    }
+}
+
+.fields_dropdown {
+    position: absolute;
+    margin-top: 0;
+    top: calc(100% + 10px);
+}
+
+.select_container {
+    flex-grow: 1;
+}
+
+@include screen-sm {
+    .fields {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@include screen-lg {
+    @include -screenHeight(728px) {
+        .root {
+            padding-top: 12px;
+        }
+
+        .fields {
+            margin-top: 12px;
+        }
+    }
+}

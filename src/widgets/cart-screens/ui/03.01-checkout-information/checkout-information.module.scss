@@ -1,0 +1,118 @@
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 4%);
+    }
+    .input_legend,
+    .input_field {
+        background: #212121;
+    }
+
+    .input_field {
+        [data-class='input'] {
+            color: $gray-color;
+        }
+    }
+
+    .phoneNumber {
+        background: #212121;
+
+        [data-select='value-container'] *,
+        [data-class='input'] {
+            color: $gray-color;
+        }
+
+        [data-select='dropdown-container'] {
+            background: #2a2a2a;
+        }
+
+        [data-select='option'] * {
+            color: $gray-color;
+
+            span {
+                color: $gray-darken-color;
+            }
+
+            &:hover {
+                background: darken(#2a2a2a, 5%);
+            }
+        }
+    }
+}
+
+.root {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba($gray-color, 60%);
+}
+
+.suptitle {
+    @include font-tthoves-medium(
+        10px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 80%)
+    );
+    text-transform: uppercase;
+}
+
+.title {
+    margin-top: 8px;
+    @include font-tthoves-medium(20px, 1.2, -0.01em, $black-color);
+}
+
+.fields {
+    margin-top: 26px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.textarea {
+    margin-top: 10px;
+
+    textarea {
+        min-height: 99px;
+        padding: 20px 16px !important;
+        @include font-tthoves-medium(14px, 1);
+        letter-spacing: -0.03em;
+        color: $black-color;
+
+        &::placeholder {
+            color: rgba($gray-darken-color, 70%);
+        }
+    }
+}
+
+.input_legend,
+.input_field {
+    background: $gray-light-color;
+
+    [data-placeholder] {
+        background: none !important;
+    }
+}
+
+.phoneNumber {
+    background: $gray-light-color;
+    align-self: flex-start;
+
+    &._error {
+        border-color: #ff0000;
+        background-color: rgba(255, 0, 0, 0.05) !important;
+    }
+}
+
+.error {
+    font: 400 13px/1 $default-font;
+    color: #ff0000;
+    margin-top: 4px;
+    padding-left: 6px;
+}
+
+@include screen-xl {
+    .fields {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}

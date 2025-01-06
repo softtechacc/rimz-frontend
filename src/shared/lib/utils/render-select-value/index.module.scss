@@ -1,0 +1,42 @@
+.select_opt,
+.select_val {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    @include font-tthoves-medium(500, 12px, 1, $black-color);
+
+    img {
+        width: 14px;
+        height: 14px;
+        flex-shrink: 0;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+
+.select_opt {
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:hover {
+        background: rgba($black-color, 5%);
+    }
+}
+
+@include darkThemeActive {
+    .select_opt,
+    .select_val {
+        color: $gray-color;
+
+        img {
+            filter: invert(1);
+        }
+    }
+
+    .select_opt {
+        &:hover {
+            background: rgba($gray-color, 5%);
+        }
+    }
+}

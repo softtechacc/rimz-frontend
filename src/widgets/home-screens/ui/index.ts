@@ -1,0 +1,11 @@
+export { Hero } from './01-hero';
+export { Trusted } from './02-trusted';
+export { About } from './03-about';
+export { Advantages } from './04-advantages';
+export { Product } from './05-product';
+export { Circles } from './06-circles';
+export { Cases } from './07-cases';
+export { Customization } from './08-customization';
+export { HighTech } from './09-high-tech';
+export { Faq } from './10-faq';
+export { TrustedLight } from './11-trusted-light';

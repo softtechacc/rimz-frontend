@@ -1,0 +1,18 @@
+.root {
+    padding: 26px 0 56px;
+    overflow: hidden;
+}
+
+.title {
+    padding: 0 16px;
+
+    @include font-tthoves-demibold(10px, 1.4);
+    color: $gray-darken-color;
+    text-align: center;
+
+    text-transform: uppercase;
+}
+
+.marquee {
+    // margin-top: 24px;
+}

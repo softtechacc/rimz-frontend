@@ -1,0 +1,44 @@
+html {
+    body {
+        background: $gray-light-color;
+        // transition: background 700ms;
+    }
+
+    &.dark-theme body {
+        background: $black-light-color;
+    }
+}
+
+.text {
+    transition: color 700ms ease
+}
+
+html.light-theme {
+    .text-gradient {
+        @include textGradient(
+            linear-gradient(165deg, $black-color, rgba($black-color, 0%) 200%)
+        );
+    }
+    .text {
+        color: $black-color;
+    }
+    .svg {
+        fill: $black-color;
+        stroke: $black-color;
+    }
+}
+
+html.dark-theme {
+    .text-gradient {
+        @include textGradient(
+            linear-gradient(165deg, $gray-color, rgba($gray-color, 0%) 200%)
+        );
+    }
+    .text {
+        color: $gray-color;
+    }
+    .svg {
+        fill: $gray-color;
+        stroke: $gray-color;
+    }
+}

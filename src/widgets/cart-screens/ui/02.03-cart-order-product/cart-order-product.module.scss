@@ -1,0 +1,140 @@
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.header_deleteBtn {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    white-space: nowrap;
+
+    @include font-tthoves-medium(10px, 1.2, -.03em, $gray-darken-color);
+    text-transform: uppercase;
+
+    svg {
+        width: 10px;
+        height: 10px;
+        stroke: $gray-darken-color;
+    }
+}
+
+.header_code {
+    @include font-tthoves-medium(10px, 1, -.03em, rgba($gray-darken-color, 60%));
+    text-transform: uppercase;
+}
+
+.header_title {
+    margin-top: 8px;
+    @include font-tthoves-medium(20px, 1.2, -.01em, $black-color);
+}
+
+.header_params {
+    margin-top: 26px;
+    margin-right: -50px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.header_params_item,
+.header_param {
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(12px, 1.2, -.01em, rgba($black-color, 80));
+}
+
+.header_row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.header_param {
+    margin-top: 28px;
+}
+
+.gallery {
+    margin-top: 20px;
+}
+
+.gallery_price {
+    margin-top: 10px;
+}
+
+.gallery_swiper {
+    overflow: visible;
+}
+
+.gallery_slide {
+    width: 140px;
+
+    img {
+        width: 100%;
+        height: 140px;
+        border-radius: 12px;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+.services {
+    margin-top: 10px;
+}
+
+.productCap {
+    margin-top: 48px;
+}
+
+@include darkThemeActive {
+    .header_params_item,
+    .header_param {
+        background: rgba($gray-color, 10%);
+        color: $gray-color;
+    }
+}
+
+@include screen-lg {
+    .gallery {
+        display: flex;
+        gap: 10px;
+    }
+
+    .gallery_main {
+        overflow: hidden;
+        width: calc(100% - 190px);
+        max-width: 187.5px * 4;
+    }
+
+    .gallery_slide {
+        width: 180px;
+
+        img {
+            height: 180px;
+        }
+    }
+
+    .gallery_price {
+        margin-top: 0;
+    }
+
+    .header_deleteBtn {
+        margin-top: 82px;
+    }
+}
+
+@include screen-xl {
+    .services {
+        margin-top: 42px;
+    }
+    .services_fields {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

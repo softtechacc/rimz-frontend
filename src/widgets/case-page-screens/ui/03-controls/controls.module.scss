@@ -1,0 +1,85 @@
+@include darkThemeActive {
+    .button_text svg {
+        stroke: $gray-color;
+    }
+}
+
+.root {
+    padding: 21px 0 72px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.button_image {
+    width: 30px;
+    height: 30px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        border-radius: 4px;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+.button_content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.button_text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @include font-tthoves-medium(14px, 1);
+    letter-spacing: -.04em;
+    color: $black-color;
+
+    svg {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+        stroke: $black-color;
+    }
+}
+
+.button_project {
+    margin-top: 8px;
+    @include font-tthoves-medium(11px, 1.1);
+    letter-spacing: -.03em;
+    color: rgba($gray-darken-color, 70%);
+}
+
+@include screen-md {
+    .button_image {
+        width: 40px;
+        height: 40px;
+
+        img {
+            border-radius: 5px;
+        }
+    }
+
+    .button_text {
+        font-size: 16px;
+    }
+
+    .button_project {
+        margin-top: 6px;
+        font-size: 15px;
+    }
+}

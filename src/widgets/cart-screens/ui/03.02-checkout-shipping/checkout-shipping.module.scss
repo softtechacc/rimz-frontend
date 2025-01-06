@@ -1,0 +1,121 @@
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 4%);
+    }
+    .radioActive {
+        .radio_text {
+            color: $gray-color;
+        }
+        .radio_text span {
+            color: $gray-darken-color;
+        }
+    }
+    .store_item {
+        span {
+            background: rgba($gray-color, 7%);
+        }
+    }
+}
+
+.root {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba($gray-color, 60%);
+}
+
+.suptitle {
+    @include font-tthoves-medium(
+        10px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 80%)
+    );
+    text-transform: uppercase;
+}
+
+.title {
+    margin-top: 8px;
+    @include font-tthoves-medium(20px, 1.2, -0.01em, $black-color);
+}
+
+.fields {
+    margin-top: 26px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.radio_text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-grow: 1;
+
+    @include font-tthoves-medium(14px, 1, -.03em, $gray-darken-color);
+
+    span {
+        text-align: right;
+        @include font-tthoves-medium(10px, 1, -.03em, $gray-darken-color);
+        text-transform: uppercase;
+    }
+}
+
+.radioActive {
+    .radio_text,
+    .radio_text span {
+        color: $black-color;
+    }
+}
+
+.store {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    max-width: 210px;
+}
+
+.store_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    @include font-tthoves-medium(14px, 1.2, -.04em, $black-color);
+
+    span {
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba($black-color, 5%);
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            width: 14px;
+        }
+    }
+}
+
+.changeStoreBtn {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+@include screen-md {
+    .store {
+        max-width: 100%;
+    }
+}
+
+@include screen-xl {
+    .fields {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}

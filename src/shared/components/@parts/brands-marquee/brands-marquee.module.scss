@@ -1,0 +1,20 @@
+.marquee_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    padding: 0 21px;
+
+    img {
+        flex-shrink: 0;
+    }
+}
+
+.marquee_item {
+    opacity: 0.35;
+    transition: opacity 0.2s ease;
+    user-select: none;
+
+    &:hover {
+        opacity: 1;
+    }
+}

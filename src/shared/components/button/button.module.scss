@@ -1,0 +1,94 @@
+@include darkThemeActive {
+    .button {
+        &:not(.button_black, .button_black-outlined, .button_white-outlined) {
+            background: $black-color;
+            color: $gray-color;
+
+            svg {
+                stroke: $gray-color;
+            }
+        }
+
+        &_black {
+            background: $gray-color;
+            color: $black-light-color;
+
+            svg {
+                stroke: $black-light-color;
+            }
+        }
+
+        &_black-outlined {
+            border-color: $gray-color;
+            color: $gray-color;
+        }
+    }
+
+    .button_black-outlined {
+        svg {
+            stroke: $gray-light-color;
+        }
+    }
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 18px;
+    border-radius: 12px;
+
+    background: #fff;
+
+    @include font-tthoves-medium(13px, 1);
+    letter-spacing: -0.02em;
+    color: #161616;
+
+    &:disabled {
+        cursor: default;
+    }
+
+    svg,
+    img {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+        stroke: #0b0b0b;
+    }
+
+    &_black {
+        background: $black-color;
+        color: $gray-color;
+
+        svg {
+            stroke: $gray-color;
+        }
+
+        &:disabled {
+            background: rgba($black-color, 7%);
+            color: rgba($black-color, 25%);
+
+            svg {
+                stroke: rgba($black-color, 25%);
+            }
+        }
+    }
+
+    &_black-outlined {
+        background: transparent;
+        border: 1px solid $black-color;
+        color: $black-color;
+    }
+
+    &_white-outlined {
+        border: 1px solid $gray-color;
+        background: transparent;
+        color: $gray-color;
+
+        svg {
+            stroke: $gray-color;
+        }
+    }
+}

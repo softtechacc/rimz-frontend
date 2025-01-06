@@ -1,0 +1,204 @@
+.root {
+    position: relative;
+
+    &:hover .hover {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+.main_swiper {
+    height: calc(100% - 74px);
+}
+
+.hover {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    padding: 23px;
+    background: linear-gradient(
+        to bottom,
+        rgba(#000, 0%),
+        rgba(#000, 80%)
+    );
+    opacity: 0;
+    visibility: hidden;
+    transition: 300ms ease-in-out;
+    transition-property: opacity, visibility;
+}
+
+.hover_text {
+    margin-top: auto    ;
+    max-width: 300px;
+    @include font-tthoves-normal(15px, 1.4, -0.02em, rgba(#FFF, 90%));
+}
+
+.main_swiperSlide {
+    height: 100%;
+    position: relative;
+    border-radius: 20px;
+}
+
+.main_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+
+    position: relative;
+    z-index: 1;
+}
+
+.main_content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    padding: 16px;
+    border-radius: inherit;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.main_info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main_info_item {
+    padding: 6px 10px;
+    border-radius: 12px;
+    background: $gray-color;
+
+    display: flex;
+    align-items: center;
+    gap: 2px;
+
+    @include font-tthoves-medium(12px, 1.2);
+    letter-spacing: -0.01em;
+    color: rgba(#0b0b0b, 80%);
+
+    svg {
+        width: 15px;
+        height: 15px;
+        flex-shrink: 0;
+        stroke: #383838;
+    }
+}
+
+.main_customizeBtn {
+    margin-top: auto;
+    margin-left: auto;
+
+    padding: 12px 16px;
+    padding-right: 16px;
+
+    border-radius: 12px;
+    background: $gray-color;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @include font-tthoves-medium(14px, 1.2);
+    letter-spacing: -0.03em;
+    color: #0b0b0b;
+
+    svg {
+        width: 17px;
+        height: 17px;
+        flex-shrink: 0;
+        stroke: $black-color;
+        fill: $black-color;
+    }
+}
+
+.sub {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.sub_button {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba($gray-color, 60%);
+
+    svg {
+        width: 11px;
+        height: 11px;
+        flex-shrink: 0;
+        stroke: $black-color;
+    }
+
+    &:disabled {
+        opacity: 0.3;
+    }
+}
+
+.sub_content {
+    width: calc(100% - 148px);
+}
+
+.sub_swiper {
+}
+
+.sub_swiperSlide {
+    width: 64px;
+    height: 64px;
+}
+
+.sub_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+@include darkThemeActive {
+    .sub_button {
+        background: rgba($gray-color, 10%);
+
+        svg {
+            stroke: $gray-color;
+        }
+    }
+}
+
+@include screen-sm {
+    .sub_swiperSlide,
+    .sub_button {
+        width: 80px;
+        height: 80px;
+        border-radius: 12px;
+    }
+
+    .main_swiper {
+        height: calc(100% - 90px);
+    }
+
+    .sub_content {
+        width: calc(100% - 180px);
+    }
+}

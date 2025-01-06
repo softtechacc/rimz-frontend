@@ -1,0 +1,567 @@
+{
+    "meta": {
+        "description": "Купите кованые диски для вашего авто. Высокое качество и стиль.",
+        "ogTitle": "Кованые диски Rimz Me – Легкие и Прочные"
+    },
+    "rims": "Диски",
+    "rimsCap": "Rims cap",
+    "cart": "Корзина",
+    "catalog": "Каталог",
+    "new": "Новинка",
+    "differentRimSize": "Под все размеры",
+    "optional": "Optional",
+    "notRecommended": "Not recommended",
+    "moreInformation": "Больше информации",
+
+    "modular": "Двухсоставной",
+    "monoblock": "Моноблок",
+    "allDesign": "Все диски",
+
+    "search": "Поиск",
+
+    "from": "From",
+    "to": "To",
+
+    "home": "Home",
+
+    "all": "All",
+
+    "prev": "Prev",
+    "next": "Next",
+
+    "selected": "Выбрано",
+    "basic": "Basic",
+    "customColor": "Индвидуальный цвет",
+    "fullscreen": "На весь экран",
+    "colors": "2 базовых + 8 индивидуальных цвета",
+
+    "set": "комплект",
+
+    "galleryInfo": "Фото информативное, на диске могут быть изображены дополнительные опции",
+
+    "pagination": {
+        "prev": "Предыдущая",
+        "next": "Следующая"
+    },
+
+    "buttons": {
+        "tryItOut": "Попробовать сейчас",
+        "contactUs": "Связаться с нами",
+        "customizeRims": "Customize Rims",
+        "select": "Выбрать",
+        "learnMore": "Узнать больше",
+        "change": "Изменить",
+        "close": "Закрыть",
+        "goToCatalog": "Перейти в каталог"
+    },
+
+    "case": {
+        "viewProject": "Перейти к проекту"
+    },
+
+    "theme": {
+        "lightMode": "Светлая тема",
+        "darkMode": "Темная тема"
+    },
+
+    "filters": {
+        "allRims": "Все диски",
+        "byCar": "По авто",
+        "bySize": "По ращмеру",
+        "sorting": "Сортировка",
+        "filter": "Фильтр",
+
+        "factoryRecommended": "Factory recommended",
+
+        "applyBtn": "Применить",
+
+        "mark": "Марка автомобиля",
+        "model": "Модель автомобиля",
+        "year": "Год",
+        "year_of_issue": "Год выпуска",
+        "modification": "Модификация",
+        "diameter": "Диаметр дисков",
+        "type": "Тип дисков",
+        "color": "Цвет дисков",
+        "pcd": "PCD",
+        "width": "Ширина",
+        "et": "ET (Outreach)",
+        "different_width_wheels": "Different width wheels",
+
+        "popularModels": "Популярные модели",
+        "newProducts": "Новые модели",
+        "recommendations": "Recommendations"
+    },
+
+    "contactForm": {
+        "title": "Есть вопросы? Нужна помощь с выбором?",
+        "text": "Свяжитесь с нашей командой экспертов, и мы подберем идеальные диски для вашего автомобиля.",
+        "name": "Имя",
+        "email": "Почта",
+        "message": "Сообщение",
+        "sendBtn": "Отправить",
+        "privacyText": "Нажимая кнопку «Отправить», вы даете согласие на обработку персональных данных в соответствии с",
+        "privacyPolicy": "Политикой Конфиденциальности"
+    },
+
+    "breadcrumbs": {
+        "home": "Домашняя страница",
+        "catalog": "Каталог дисков",
+        "terms": "Terms",
+        "about": "О нас",
+        "cases": "Наши кейсы",
+        "casesDetail": "Детали проекта"
+    },
+
+    "services": {
+        "title": "Дополнительные опции",
+        "showAllServices": "Смотреть все опции",
+        "data": [
+            {
+                "title": "Rims polishing",
+                "text": "Gives your rims a unique look, can be applied to individual elements of the rims",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Chrome plating",
+                "text": "Adds individuality and uniqueness to the car",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Brushing",
+                "text": "Hand sanding followed by covering with tinting varnish",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Branded plate",
+                "text": "Stainless steel branded plaque mounted on the rim of the wheel.",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Individual engraving",
+                "text": "Individual engraving of any words and symbols on the surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "False bolts",
+                "text": "Simulate a composite disk and add accents to the design of the model",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Anodizing",
+                "text": "Electroplating of the aluminum surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Complex painting",
+                "text": "Multi-color painting, satin colors",
+                "price": "+$200.00"
+            }
+        ]
+    },
+
+    "menu": {
+        "discover": "Навигация",
+        "nav": [
+            {
+                "name": "Каталог дисков",
+                "image": "/img/menu/catalog.jpg",
+                "href": "/catalog"
+            },
+            {
+                "name": "Наши кейсы",
+                "image": "/img/menu/cases.jpg",
+                "href": "/cases"
+            },
+            {
+                "name": "О нас",
+                "image": "/img/menu/about.jpg",
+                "href": "/about"
+            }
+        ],
+        "subnav": [
+            {
+                "name": "Преимущества",
+                "text": "Уникальные преимущества нашей компании",
+                "href": "/#advantages"
+            },
+            {
+                "name": "Производство",
+                "text": "Как мы производим диски",
+                "href": "/#production"
+            },
+            {
+                "name": "FAQ",
+                "text": "Мы ответим на любые вопросы",
+                "href": "/#faq"
+            },
+            {
+                "name": "Наши контакты",
+                "text": "Онлайн 24/7",
+                "href": "/about#contacts"
+            }
+        ]
+    },
+
+    "cartModal": {
+        "title": "Товар добавлен в корзину",
+        "expectDelivery": "Ожидаемая дата доставки",
+        "additionalService": "Дополнительные опции",
+        "total": "Итоге",
+        "goToTheCart": "Перейти в корзину",
+        "placeAnOrder": "Оформить заказ"
+    },
+
+    "priceNumbers": {
+        "1": "Цена за комплект",
+        "2": "Цена за 2 комплекта",
+        "3": "Цена за 3 комплекта",
+        "4": "Цена за 4 комплекта",
+        "5": "Цена за 5 комплектов"
+    },
+
+    "map": {
+        "ourOffice": "Наш магазин",
+        "viewOnMap": "Посмотреть на карте",
+        "selected": "Выбрано",
+        "openOffice": "Магазин открыт"
+    },
+
+    "header": {
+        "searchRims": "Поиск дисков",
+        "nav": [
+            { "name": "Каталог дисков", "href": "/catalog" },
+            { "name": "О нас", "href": "/about" },
+            { "name": "Наши кейсы", "href": "/cases" },
+            { "name": "Связаться с нами", "href": "#contact-us" },
+            { "name": "FAQ", "href": "/#faq" }
+        ],
+        "craftLab": "Craft Lab"
+    },
+
+    "footer": {
+        "text": "Нужна помощь с выбором? Свяжитесь с нашей командой экспертов, и мы подберем идеальные диски для вашего автомобиля.",
+        "nav": [
+            {
+                "title": "Lorem 1",
+                "links": [
+                    { "name": "О нас", "href": "/about" },
+                    { "name": "Преимущества", "href": "/#advantages" },
+                    { "name": "Производство", "href": "/#production" },
+                    { "name": "FAQ", "href": "/#faq" }
+                ]
+            },
+            {
+                "title": "Lorem 2",
+                "links": [
+                    { "name": "Оплата", "href": "/#faq-payment" },
+                    { "name": "Доставка", "href": "/#faq-delivery" },
+                    { "name": "Возврат", "href": "/#faq-returns" },
+                    { "name": "Связаться с нами", "href": "/about#contacts" }
+                ]
+            }
+        ],
+        "copyright": "© Copyright Rimz 2024",
+        "securityPolicy": "Политика информационной безопасности",
+        "securityPolicyMob": "Политика информационной безопасности",
+        "cookiePolicy": "Политика COOKIES",
+        "termsCondition": "Правила и условия",
+        "scrollToTop": "На верх"
+    },
+
+    "homePage": {
+        "meta": {
+            "title": "Купить кованые диски - Rimz Me",
+            "description": "Rimz производство и продажа кованых дисков"
+        },
+        "hero": {
+            "title": "Производство кованных дисков",
+            "text": "Мы гордимся тем, что предлагаем лучшие кованые диски на рынке. Наш опыт и страсть к качеству обеспечивают непревзойденные продукты для вашего автомобиля.",
+            "ourCases": "Наши кейсы"
+        },
+        "form": {
+            "suptitle": "Lorem Ipsum",
+            "title": "Выбор дисков",
+            "search": "Поиск",
+            "text": "Возникили проблемы?",
+            "contactUs": "Свяжитесь с нами"
+        },
+        "trusted": {
+            "title": "Надежные отраслевые связи"
+        },
+        "about": {
+            "suptitle": "О нас",
+            "text": "Наши кованые диски изготавливаются с применением передовых технологий и высококачественного материала, что гарантирует их легкость, прочность и стильный дизайн.",
+            "small_text": "Мы предлагаем более 550 дизайнов дисков"
+        },
+        "advantages": {
+            "suptitle": "Наши преимущества",
+            "title": "Lorem ipsum dolor sit amet",
+            "data": [
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Раскройте весь потенциал вашего автомобиля с дисками, разработанными для высоких скоростей. Гарантия качества, прочности и надежности.",
+                    "name": "Качество"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "На нашем сайте вы можете выбрать модель своего автомобиля, загрузить модели дисков и примерить их в 360°. Это поможет вам сделать правильный выбор перед покупкой.",
+                    "name": "Интерактив"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Если ваш автомобиль находится на гарантии, наши кованые диски помогут её сохранить.",
+                    "name": "Гарантия"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "В каталоге доступно 550 дизайнов и уникальная возможность создать уникальный дизайн. Наши 3D-художники и технологи могут создать уникальный дизайн по вашему заказу. Мы реализуем любые ваши идеи и пожелания, воплощая их в жизнь.",
+                    "name": "Все позиции"
+                }
+            ]
+        },
+        "product": {
+            "suptitle": "Наш продукт",
+            "title": "Сертифицированное производство кованых дисков Rimz",
+            "text": "Мы стремимся воплотить в жизнь любые ваши идеи и пожелания.",
+            "from": "От"
+        },
+        "circles": {
+            "title": "Lorem ipsum dolor sit amet amet sit dolor ipsum lorem"
+        },
+        "case": {
+            "projects": "Проекта",
+            "title": "Наши кейсы",
+            "viewAllCases": "Посмотреть все кейсы",
+            "viewProject": "Перейти к проекту"
+        },
+        "customization": {
+            "workshop": "Workshop",
+            "title": "Примерка дисков онлайн",
+            "suptitle": "Выберите кованный диск и укажите цвет",
+            "personalization": "Персонализация"
+        },
+        "highTech": {
+            "suptitle": "ВЫСОКОТЕХНОЛОГИЧНЫЙ ПРОЦЕСС КОВКИ",
+            "text": "Rimz - это компания, которая производит кованые диски, полностью изготовленные на собственном производстве.",
+            "data": [
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Дизайн",
+                    "subtitle": "Выберите диски из каталога или оставьте заявку",
+                    "text": "Ознакомьтесь с нашим каталогом и найдите идеальные диски для вашего автомобиля. Если Вам нужна консультация, оставьте заявку. Вы можете так же позвонить по телефону +37120708708, whatsapp, Telegram, и мы вам поможем."
+                },
+                {
+                    "media": "/media/rim-dev.mp4",
+                    "duration": 5500,
+                    "title": "Разработка",
+                    "subtitle": "Мы свяжемся с вами",
+                    "text": "Воплотите свои идеи в реальность. У нас доступен огромный выбор дисков, более 550 дизайнов. Если у вас есть уникальная идея, мы можем её воплотить в жизнь. Но мы уверены, что вы обязательно найдете свой следующий комплект кованых дисков из нашего каталога"
+                },
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Простой процесс заказа",
+                    "subtitle": "Осуществляем заказ",
+                    "text": "Мы обработаем ваш заказ и приступим к его выполнению. "
+                }
+            ]
+        },
+        "faq": {
+            "title": "Часто задаваемые вопросы"
+        }
+    },
+
+    "aboutPage": {
+        "hero": {
+            "title": "О нас",
+            "text": "Мы специализируемся на производстве кованых дисков высочайшего качества. Наш опыт и приверженность к инновациям позволяют нам создавать продукцию, которая сочетает в себе превосходные эксплуатационные характеристики и стильный дизайн. Мы предлагаем уникальное решение для вашего автомобиля.",
+            "explore": "Исследовать"
+        },
+        "about": {
+            "suptitle": "О нас",
+            "text": "Наш опыт и приверженность к инновациям позволяют нам создавать продукцию, которая сочетает в себе превосходные эксплуатационные характеристики и стильный дизайн",
+            "tags": [
+                "Глобальный охват",
+                "Непревзойденное качество",
+                "Экспертная поддержка"
+            ],
+            "slogan": {
+                "title": "Rimz, ощутите мощь и стиль на каждом повороте",
+                "text": "Мы гордимся тем, что предлагаем лучшие кованые диски на рынке. Наш опыт и страсть к качеству обеспечивают непревзойденные продукты для вашего автомобиля.",
+                "title_2": "Мы производим диски",
+                "text_2": "Выберите из 550 моделей дисков и примерьте их в 360°-конструкторе или закажите свой уникальный кастомный дизайн. С многолетним опытом и приверженностью к качеству, мы предлагаем нашим клиентам лучшие кованые диски. Наша миссия – чтобы клиент получил высококлассный продукт, где может добавить дополнительные функции и улучшить визуально свой автомобиль с помощью кованых дисков, сочетающих исключительную производительность скорости, качества и прочности, надежности и потрясающий внешний вид."
+            }
+        },
+        "team": {
+            "suptitle": "Наша команда",
+            "title": "Get to know the people that get it all done",
+            "text": "С многолетним опытом и приверженностью к качеству, мы предлагаем нашим клиентам лучшие кованые диски",
+            "bottom_text": "Наша миссия – чтобы клиент получил высококлассный продукт, где может добавить дополнительные функции и улучшить визуально свой автомобиль",
+            "data": [
+                {
+                    "name": "Hugo Sans",
+                    "position": "Founder",
+                    "img": "/img/about/team-1.jpg"
+                },
+                {
+                    "name": "Kwame Mbeki",
+                    "position": "Customization Specialist",
+                    "img": "/img/about/team-2.jpg"
+                },
+                {
+                    "name": "Matteo Dubois",
+                    "position": "Customer Experience Manager",
+                    "img": "/img/about/team-3.jpg"
+                }
+            ]
+        },
+        "trusted": {
+            "title": "Надежные отраслевые связи"
+        },
+        "contact": {
+            "title": "Наши основные магазины",
+            "ourOffice": "Наш офис"
+        }
+    },
+
+    "notFoundPage": {
+        "notFound": "Страница не найдена",
+        "text": "Извините, эта страница могла быть удалена или перемещена по новому адресу",
+        "goToMain": "На главную"
+    },
+
+    "searchPage": {
+        "resultsFor": "Результат для"
+    },
+
+    "casesPage": {
+        "page": "Наши кейсы",
+
+        "projects": "Проекта",
+        "previousProject": "Предыдущий кейс",
+        "nextProject": "Следующий кейс"
+    },
+
+    "catalogPage": {
+        "meta": {
+            "title": "Кованые диски Rimz Me – Легкие и Прочные – Rimz | rimz.me",
+            "description": "Кованые диски для всех марок машин"
+        },
+        "page": "Каталог дисков",
+
+        "title": "Кованые диски",
+        "products": "продукт(ов)",
+        "text": "Укажите конкретный тип и размер в параметрах при подборе кованых дисков",
+
+        "tenColors": "10+ цветов"
+    },
+
+    "productPage": {
+        "meta": {
+            "title": "Кованые диски Rimz Me – Легкие и Прочные – Rimz | rimz.me",
+            "description": "Изысканные и прочные кованые премиум диски для вашего автомобиля. Отличное сочетание дизайна и высокой функциональности делает эти кованные диски идеальным выбором. Доступные диаметры: R18, R19, R20, R21, R22, R23, R24"
+        },
+        "page": "Каталог дисков",
+        "description_content": "Изысканные и прочные кованые премиум диски для вашего автомобиля. Отличное сочетание дизайна и высокой функциональности делает эти кованные диски идеальным выбором.",
+        "haveQuestion": "ЕСТЬ ВОПРОС? Напишите <a target='_blank' href='https://wa.me/37120708708'>WhatsApp +37120708708</a>",
+        "description": "Описание",
+        "available": "Доступно",
+        "contactText": "Если у вас возникли вопросы, вы можете",
+        "contactUs": "Связаться с нами",
+        "addToCart": "Добавить в корзину",
+        "parameters": "Параметры дисков",
+        "diameters": "Доступные диаметры",
+        "colorPalette": "Доступная цветовая палитра",
+        "colorPaletteText": "Помимо двух базовых цветов, есть возможность покрасить диск в 8 индивидуальных цветов.",
+        "baseColor": "Базовый цвет",
+
+        "forgedCaps": "Выберите колпачки",
+        "popularRims": "Популярные диски"
+    },
+
+    "cartPage": {
+        "orderSent": "Заказ отправлен",
+        "rimsCatalog": "Каталог дисков",
+        "page": "Корзина",
+        "items": "товар(ов)",
+        "yourOrder": "Ваш заказ",
+        "checkoutPayment": "Оформление заказа и оплата ",
+        "code": "Код",
+        "deleteOrder": "Удалить заказ",
+        "summary": "Итого",
+        "itemForTotal": "товар(ов) на сумму",
+        "shippingCosts": "Shipping costs",
+        "total": "Итого",
+        "continueOrdering": "Оформить заказ",
+        "specifyCar": "Please specify your car model",
+        "placeAnOrder": "Оформить заказ",
+        "needHelp": "Нужна помощь? <a href=\"#\" target=\"_blank\">Свяжитесь с нами</a>",
+        "terms": "Нажимая на кнопку, вы соглашаетесь с <a href=\"/terms\" target=\"_blank\">Условиями обработки</a> и <a href=\"/terms\" target=\"_blank\">Условиями продажи</a>",
+        "completeFields": "Пожалуйста, заполните поля ниже",
+        "contactInformation": "Контактная информация",
+        "payMethod": "Пожалуйста, выберите способ оплаты",
+        "shippingMethod": "Пожалуйста, выберите способ доставки",
+        "shippingAddress": "Адрес доставки",
+        "pickupInStore": "Самовывоз из магазина (бесплатно)",
+        "transportationCompany": "Транспортная компания",
+        "courierDelivery": "Доставка курьером",
+        "changeStoreBtn": "Выбрать магазин",
+        "cardDetails": "Данные карты",
+        "physicalPerson": "Physical person",
+        "legalEntity": "Legal entity",
+        "creditCard": "Credit card",
+        "payByBank": "Оплата через банк",
+        "byCardOrCash": "Картой или наличными",
+        "firstname": "Имя",
+        "email": "Электронная почта",
+        "inStorePayment": "Оплата в магазине",
+        "cardNumber": "Card number",
+        "cardholderName": "Cardholder’s name",
+        "date": "Date (MM/YY)",
+        "cvv": "CVV/CVC",
+        "redirect": "Вы будете перенаправлены на страницу оплаты после проверки заказа",
+        "provideEmail": "Пожалуйста, укажите свой адрес электронной почты, чтобы мы могли отправить вам квитанцию",
+        "getAnInvoice": "Получить квитанцию",
+        "tin": "TIN (Taxpayer Identification Number)",
+        "psrn": "PSRN (Principal State Registration Number)",
+        "bic": "BIC (Bank Identification Code)",
+        "accountNumber": "Account number",
+        "reverseInvoice": "Reverse invoice",
+        "companyName": "Company name",
+        "companyNumber": "Company registration number",
+        "companyEmail": "Company email",
+        "companyAddress": "Company address",
+        "comment": "Комментарий к заказу"
+    },
+
+    "customization": {
+        "nothing": "Пусто",
+        "capsNotSelected": "Rims forged caps not selected",
+        "rimNotSelected": "Диск не выбран",
+        "selectType": "Тип диска",
+        "selectedRims": "Selected rims",
+        "selectedRimsCap": "Selected rims forged cap",
+        "purchase": "Приобрести",
+        "totalValue": "Всего"
+    },
+
+    "invoice": {
+        "title": "Invoice",
+        "issue_date": "Issue date",
+        "due_date": "Due date",
+        "currency": "Currency",
+        "phone": "Phone",
+        "details": "Invoice details",
+        "qty": "Qty",
+        "description": "Description",
+        "price": "Price",
+        "amount": "Amount",
+        "shippingCosts": "Shipping costs",
+        "tax": "Tax",
+        "total": "Итого",
+        "toPay": "To pay",
+        "payNow": "Pay now",
+        "downloadPdf": "Download PDF",
+        "emailed": "Your invoice has also been emailed"
+    }
+}

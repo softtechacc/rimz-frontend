@@ -1,0 +1,37 @@
+.button {
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(12px, 1.4);
+    letter-spacing: -.01em;
+    color: $black-color;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    svg {
+        width: 8px;
+        height: 8px;
+        flex-shrink: 0;
+        stroke: $black-color;
+    }
+}
+
+@include screen-sm {
+    .button {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+}
+
+@include darkThemeActive {
+    .button {
+        background: rgba($gray-color, 10%);
+        color: rgba($gray-color, 80%);
+        svg {
+            stroke: $gray-color;
+        }
+    }
+}

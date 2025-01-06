@@ -1,0 +1,112 @@
+.pag {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pag_prev {
+    margin-right: 4px;
+}
+
+.pag_next {
+    margin-left: 4px;
+}
+
+.pag_page {
+    cursor: pointer;
+}
+
+.pag_pageLink {
+    @include font-tthoves-medium(
+        13px,
+        1,
+        -0.02em,
+        rgba($gray-darken-color, 70%)
+    );
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba($black-color, 5%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.pag_breakLink {
+    @include font-tthoves-medium(
+        13px,
+        1,
+        -0.02em,
+        rgba($gray-darken-color, 70%)
+    );
+    cursor: pointer;
+    user-select: none;
+}
+
+.pag_nextLink,
+.pag_prevLink {
+    @include font-tthoves-medium(13px, 1, -0.02em, $black-color);
+    cursor: pointer;
+    user-select: none;
+}
+
+.pag_disabled {
+    .pag_nextLink,
+    .pag_prevLink {
+        color: rgba($gray-darken-color, 50%);
+        cursor: default;
+    }
+}
+
+.pag_active {
+    cursor: default;
+
+    .pag_pageLink {
+        color: $black-color;
+    }
+}
+
+@include darkThemeActive {
+    .pag_nextLink,
+    .pag_prevLink {
+        color: $gray-color;
+    }
+
+    .pag_disabled {
+        .pag_nextLink,
+        .pag_prevLink {
+            color: rgba($gray-darken-color, 50%);
+        }
+    }
+
+    .pag_active {
+        .pag_pageLink {
+            color: $gray-color;
+        }
+    }
+
+    .pag_pageLink {
+        border: 1px solid rgba($gray-color, 20%);
+        background: rgba($gray-color, 7%);
+    }
+}
+
+@include screen-xs {
+    .pag {
+        gap: 6px;
+    }
+
+    .pag_pageLink {
+        width: 42px;
+        height: 42px;
+    }
+
+    .pag_prev {
+        margin-right: 26px;
+    }
+
+    .pag_next {
+        margin-left: 26px;
+    }
+}

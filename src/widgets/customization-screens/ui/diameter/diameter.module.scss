@@ -1,0 +1,48 @@
+.optionActive {
+    background: $black-color;
+    color: $gray-color;
+}
+
+.dropdown {
+    background: #efeeef;
+    box-shadow: 0 0 15px rgba(#212121, 15%);
+}
+
+@include darkThemeActive {
+    .dropdown,
+    .container {
+        background: rgba($gray-color, 7%);
+    }
+
+    @include screen-lg {
+        .dropdown,
+        .container {
+            background: #292929;
+        }
+    }
+
+    .value {
+        color: $gray-color;
+    }
+
+    .option {
+        color: $gray-darken-color;
+    }
+
+    .optionActive {
+        color: $gray-color;
+    }
+}
+
+@include screen-lg {
+    .root {
+        width: 228px;
+    }
+
+    .dropdown {
+        position: absolute;
+        top: auto;
+        bottom: 100%;
+        transform: translateY(-16px);
+    }
+}

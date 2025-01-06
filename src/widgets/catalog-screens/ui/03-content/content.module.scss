@@ -1,0 +1,29 @@
+.productList {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.paginate {
+    margin: 62px auto 0;
+    display: flex;
+    justify-content: center;
+}
+
+@include screen-sm {
+    .productList {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@include screen-md {
+    .productList {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@include screen-xxl {
+    .productList {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

@@ -1,0 +1,59 @@
+.root {
+    padding: 26px 0 31px;
+}
+
+.title {
+    @include font-tthoves-medium(32px, 1, -0.04em, $black-color);
+}
+
+.text {
+    margin-top: 14px;
+    @include font-tthoves-medium(
+        15px,
+        1.2,
+        -0.03em,
+        rgba($gray-darken-color, 70%)
+    );
+}
+
+.list {
+    margin-top: 42px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.swiper {
+    margin-top: 32px;
+}
+
+.swiper_slide {
+    width: 268px;
+}
+
+@include screen-sm {
+    .product {
+        font-size: 20px;
+    }
+}
+
+@include screen-md {
+    .product {
+        font-size: 12px;
+    }
+
+    .productColors {
+        gap: 10px;
+    }
+
+    .productColorsItem {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@include screen-lg {
+    .root {
+        padding: 46px 0;
+    }
+}

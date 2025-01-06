@@ -1,0 +1,160 @@
+.root {
+    padding: 70px 0;
+}
+
+.head {
+    border-top: 1px solid rgba($black-color, 15%);
+    padding-top: 24px;
+}
+
+.suptitle {
+    max-width: 271px;
+    width: 100%;
+    margin-left: auto;
+
+    @include font-tthoves-medium(10px, 1);
+    color: $gray-darken-color;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    text-transform: uppercase;
+}
+
+.box {
+    margin-top: 82px;
+}
+
+.box_left {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.logo {
+    width: 63px;
+    flex-shrink: 0;
+    position: absolute;
+    left: 32px;
+    top: 32px;
+}
+
+.text {
+    max-width: 244px;
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -0.03em;
+    color: $black-color;
+}
+
+.image {
+    width: 100%;
+    height: 496px;
+    border-radius: 24px;
+    object-fit: cover;
+    object-position: center;
+    position: relative;
+
+    img,
+    video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: inherit;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+.mobileContent {
+    margin-top: 42px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+}
+
+.mobileContent_item {
+}
+
+.item_title {
+    @include font-tthoves-medium(32px, 0.85);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.item_subtitle {
+    margin-top: 32px;
+
+    @include font-tthoves-medium(18px, 1.4);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.item_text {
+    margin-top: 16px;
+
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+
+    max-width: 500px;
+}
+
+@include screen-sm {
+    .item_title {
+        font-size: 42px;
+    }
+}
+
+@include screen-md {
+    .image {
+        height: 600px;
+    }
+}
+
+@include screen-lg {
+    .box {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .box_left {
+        width: 500px;
+    }
+    @include -screenHeight(600px) {
+        .image {
+            height: 500px !important;
+        }
+    }
+}
+
+@include screen-xl {
+    .box_left {
+        width: 560px;
+    }
+
+    .image {
+        height: 670px;
+    }
+}
+
+@include screen-xxl {
+    .box {
+        gap: 100px;
+    }
+
+    .box_left {
+        width: 640px;
+    }
+}
+
+@media screen and (min-height: 820px) {
+    .image {
+        height: 730px;
+    }
+}

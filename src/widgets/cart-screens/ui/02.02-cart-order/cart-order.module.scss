@@ -1,0 +1,9 @@
+.root {
+    overflow: hidden;
+    margin: 0 (-$padding-lg);
+    padding: 0 $padding-lg;
+
+    .item + .item {
+        margin-top: 62px;
+    }
+}

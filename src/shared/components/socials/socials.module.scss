@@ -1,0 +1,46 @@
+:global([data-main-layout].black-theme) .footer,
+.black.socials {
+    .socials_item {
+        &:hover {
+            background: $gray-color;
+            color: $black-color;
+        }
+    }
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    > span {
+        @include font-tthoves-medium(14px, 1.1);
+        letter-spacing: -0.01em;
+        color: #8d8d8d;
+    }
+}
+
+.socials_item {
+    padding: 10px;
+    border-radius: 30px;
+    border: 1px solid #8d8d8d;
+
+    @include font-tthoves-demibold(10px, 1);
+    color: #8d8d8d;
+
+    text-transform: uppercase;
+
+    position: relative;
+}
+
+@include screen-md {
+    .socials_item {
+        transition: 0.2s ease;
+        transition-property: background, color;
+
+        &:hover {
+            background: $black-color;
+            color: $white-color;
+        }
+    }
+}

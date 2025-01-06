@@ -1,0 +1,58 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    &Disabled {
+        cursor: default;
+    }
+}
+
+.valueContainer {
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+.icon_default {
+    width: 16px;
+    height: 16px;
+    stroke: rgba(#6F767E, 70%);
+    fill: rgba(#6F767E, 70%);
+}
+
+.value {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    flex: 1 1;
+
+    &_disabled {
+        pointer-events: none;
+    }
+}
+
+.value_default {
+    padding: 10px 0;
+    font: 400 16px/1.25 $default-font;
+    color: #000;
+}
+
+.arrow {
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow_default {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+
+    img {
+        width: 75%;
+        height: 75%;
+    }
+}

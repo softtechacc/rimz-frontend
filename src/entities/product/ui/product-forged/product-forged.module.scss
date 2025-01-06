@@ -1,0 +1,169 @@
+.root {
+    padding: 4px;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+
+    overflow: hidden;
+
+    font-size: 16px;
+
+    cursor: pointer;
+    border: 1px solid transparent;
+
+    &.active {
+        border-color: $gray-darken-color;
+    }
+}
+
+.selected {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px;
+    background: $gray-color;
+    border-radius: 10px;
+
+    @include font-tthoves-medium(12px, 1.2, -0.04em, rgba($black-color, 80%));
+
+    svg {
+        width: 11px;
+        height: 11px;
+        stroke: $black-color;
+        transform: translateY(1px);
+    }
+}
+
+.block {
+    width: 100%;
+    height: 21.5625em;
+    border-radius: 20px;
+    overflow: hidden;
+
+    position: relative;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+.swiper_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.box {
+    padding: 10px;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    pointer-events: none;
+}
+
+.box_bottom {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.list_item {
+    padding: 12px;
+    border-radius: 10px;
+    // background: rgba($gray-color, 30%);
+    background: rgba($black-color, 90%);
+    backdrop-filter: blur(10px);
+
+    @include font-tthoves-medium(12px, 1.2, -0.03em, rgba($gray-color, 100%));
+}
+
+.pagination {
+    margin-left: 13px;
+
+    display: flex;
+    gap: 6px;
+}
+
+.pagination_item {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba($black-color, 60%);
+
+    &Active {
+        background: $black-color;
+    }
+}
+
+.content {
+    padding: 20px 12px 16px;
+}
+
+.content_title {
+    @include font-tthoves-medium(18px, 1, -0.06em, $black-color);
+}
+
+.content_text {
+    margin-top: 8px;
+    @include font-tthoves-normal(12px, 1.2, -0.04em, $gray-darken-color);
+}
+
+.colors {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.colors_item {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    cursor: pointer;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+    }
+
+    &.active {
+        pointer-events: none;
+    }
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 7%);
+
+        &.active {
+            border-color: $gray-color;
+        }
+    }
+}

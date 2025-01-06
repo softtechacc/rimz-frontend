@@ -1,0 +1,141 @@
+.root {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.text {
+    max-width: 244px;
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -0.03em;
+    color: $black-color;
+}
+
+.content {
+    padding-top: 60px;
+    flex-grow: 1;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.titles {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+}
+
+.titles_item {
+    @include font-tthoves-medium(42px, 0.85);
+    letter-spacing: -0.04em;
+    color: rgba($black-color, 15%);
+
+    transition: color 300ms ease;
+
+    position: relative;
+
+    cursor: pointer;
+
+    &Active {
+        color: $black-color;
+        cursor: default;
+
+        span {
+            display: block;
+            margin-top: 15px;
+            width: 100%;
+            height: 4px;
+            border-radius: 4px;
+            background: rgba($black-color, 15%);
+
+            position: relative;
+
+            strong {
+                content: '';
+                display: block;
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                border-radius: inherit;
+                background: $black-color;
+                transform-origin: left center;
+                animation: timerAnimation 1.7s linear;
+            }
+        }
+    }
+}
+
+.description {
+    max-width: 356px;
+    padding-top: 20px;
+    margin-top: auto;
+}
+
+.description_title {
+    @include font-tthoves-medium(18px, 1.4);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.description_text {
+    margin-top: 16px;
+
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+}
+
+.enter {
+    opacity: 0;
+}
+
+.enterActive {
+    opacity: 1;
+    transition: opacity 200ms ease;
+}
+
+.exit {
+    opacity: 1;
+}
+
+.exitActive {
+    opacity: 0;
+    transition: opacity 200ms ease;
+}
+
+@keyframes timerAnimation {
+    0% {
+        transform: scaleX(0);
+    }
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+@include screen-lg {
+    @include -screenHeight(600px) {
+        .text {
+            max-width: 320px;
+        }
+        .titles_item {
+            font-size: 32px;
+        }
+    }
+}
+
+@include screen-xxl {
+    .content {
+        padding-top: 100px;
+    }
+
+    .title {
+        gap: 62px;
+    }
+
+    .titles_item {
+        font-size: 52px;
+    }
+}

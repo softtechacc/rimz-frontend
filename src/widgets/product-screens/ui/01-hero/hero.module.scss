@@ -1,0 +1,275 @@
+.root {
+    padding: 26px 0;
+}
+
+.wrapper {
+    margin-top: 58px;
+}
+
+.carousel {
+    height: 454px;
+}
+
+.wrapper_right {
+    margin-top: 62px;
+}
+
+.suptitle {
+    @include font-tthoves-medium(10px, 1);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+    text-transform: uppercase;
+}
+
+.title {
+    margin-top: 16px;
+
+    @include font-tthoves-medium(32px, 1.1);
+    letter-spacing: -0.04em;
+    color: $black-color;
+
+    max-width: 2550px;
+
+    span {
+        margin-left: 12px;
+        padding: 12.5px 10px;
+        border-radius: 12px;
+        background: rgba($black-color, 5%);
+        backdrop-filter: blur(30px);
+
+        @include font-tthoves-medium(12px, 1.2);
+        letter-spacing: -0.01em;
+        color: $black-color;
+        vertical-align: middle;
+    }
+}
+
+.description_content {
+    margin-top: 14px;
+    @include font-tthoves-normal(15px, 1.2);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+}
+
+.text {
+    margin-top: 28px;
+    @include font-tthoves-normal(15px, 1.2);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+}
+
+.block {
+    margin-top: 32px;
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba($gray-color, 60%);
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.price_value {
+    @include font-tthoves-medium(24px, 1);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.price_text {
+    margin-top: 8px;
+    @include font-tthoves-medium(10px, 1);
+    letter-spacing: -0.03em;
+    color: rgba($gray-darken-color, 60%);
+    text-transform: uppercase;
+}
+
+.addToCart {
+    margin-top: 24px;
+    width: 100%;
+
+    svg {
+        fill: $gray-color;
+        width: 14px;
+        height: 14px;
+        transform: translateY(1px);
+    }
+}
+
+.contactUs {
+    margin-top: 20px;
+    text-align: center;
+
+    @include font-tthoves-normal(13px, 1.15);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+
+    a {
+        @include font-tthoves-medium(13px, 1.15);
+        color: $black-color;
+        letter-spacing: -0.03em;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+.filters {
+    margin-top: 52px;
+
+    > * + * {
+        margin-top: 52px;
+    }
+}
+
+.carousel_text {
+    margin-top: 16px;
+    padding: 0 9px;
+    @include font-tthoves-medium(16px, 1.4, -0.02em, rgba($black-color, 60%));
+}
+
+@include darkThemeActive {
+    .title {
+        span {
+            background: rgba($gray-color, 10%);
+            color: $gray-color;
+        }
+    }
+
+    .block {
+        background: rgba($gray-color, 6%);
+    }
+
+    .contactUs {
+        a {
+            color: $gray-color;
+        }
+    }
+
+    .addToCart svg {
+        fill: $black-color;
+    }
+}
+
+@include screen-sm {
+    .carousel {
+        height: 500px;
+    }
+
+    .title {
+        font-size: 42px;
+        max-width: 100%;
+    }
+}
+
+@include screen-md {
+    .carousel {
+        height: 600px;
+    }
+}
+
+@include screen-lg {
+    .wrapper {
+        display: grid;
+        gap: 30px;
+        grid-template-columns: 500px calc(100% - 530px);
+    }
+
+    .sticky {
+        position: sticky;
+        top: 30px;
+    }
+
+    .wrapper_right {
+        margin-top: 0;
+    }
+
+    @include -screenHeight(780px) {
+        .root {
+            padding-top: 8px;
+        }
+        .wrapper {
+            margin-top: 24px;
+        }
+        .filters {
+            margin-top: 30px;
+
+            > * + * {
+                margin-top: 30px;
+            }
+        }
+    }
+    @include -screenHeight(600px) {
+        .title {
+            margin-top: 16px;
+            font-size: 36px;
+        }
+        .carousel {
+            height: 500px;
+        }
+        .block {
+            margin-top: 24px;
+        }
+    }
+}
+@include screen-xl {
+    .block {
+        display: flex;
+        align-items: center;
+    }
+
+    .row {
+        gap: 24px;
+        flex-grow: 1;
+        justify-content: flex-start;
+    }
+
+    .counter {
+        margin-left: auto;
+    }
+
+    .price {
+        white-space: nowrap;
+    }
+
+    .addToCart {
+        margin-top: 0;
+        margin-left: 32px;
+        width: auto;
+        white-space: nowrap;
+    }
+
+    .contactUs {
+        margin-top: 0;
+        text-align: left;
+        max-width: 167px;
+        width: 100%;
+    }
+
+    .services {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@include screen-xxl {
+    .wrapper {
+        grid-template-columns: 620px calc(100% - 650px);
+    }
+}
+
+@include screen-xxxl {
+    .wrapper {
+        gap: 70px;
+        grid-template-columns: 620px calc(100% - 690px);
+    }
+}
+
+@media screen and (min-height: 820px) {
+    .carousel {
+        height: 690px;
+    }
+    .sticky {
+        top: 50px;
+    }
+}

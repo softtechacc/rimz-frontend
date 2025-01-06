@@ -1,0 +1,112 @@
+.root {
+    padding: 16px 10px;
+    border-radius: 20px;
+    background: $gray-color;
+
+    margin-bottom: 80px;
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: 1fr;
+    // grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+.tabs_item {
+    padding: 16px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+    @include font-tthoves-medium(12px, 1.2, -0.03em, $gray-darken-color);
+
+    &:disabled {
+        background: $black-color;
+        color: $gray-color;
+    }
+}
+
+.select_root {
+    margin-top: 16px;
+}
+
+.select_container,
+.select_dropdown {
+    background: #e4e3e4;
+}
+
+.list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    max-height: 580px;
+    overflow: auto;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 7%);
+    }
+
+    .tabs_item {
+        color: $gray-darken-color;
+        background: rgba($gray-color, 5%);
+
+        &:disabled {
+            background: $gray-color;
+            color: $black-color;
+        }
+    }
+
+    .select_container,
+    .select_dropdown {
+        background: #292929;
+    }
+
+    .select_option {
+        color: $gray-darken-color;
+
+        &Active {
+            color: $gray-color;
+        }
+    }
+
+    .select_value {
+        color: $gray-color;
+    }
+}
+
+@include screen-sm {
+    .list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@include screen-lg {
+    .list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@include screen-xl {
+    .root {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        margin-bottom: 0;
+        padding: 16px;
+    }
+    .list {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        height: 0px;
+        overflow: auto;
+    }
+}

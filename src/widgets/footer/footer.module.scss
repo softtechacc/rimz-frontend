@@ -1,0 +1,290 @@
+:global(html.dark-theme) .footer,
+.black.footer {
+    background: #121212;
+
+    .logo_light {
+        display: none;
+    }
+
+    .logo_dark {
+        display: block;
+    }
+
+    .text {
+        color: $gray-color;
+    }
+
+    .catalogBtn {
+        background: $gray-color;
+        color: $black-color;
+
+        svg {
+            stroke: $black-color;
+        }
+    }
+
+    .nav_links_item {
+        color: $gray-color;
+
+        svg {
+            stroke: $gray-color;
+        }
+
+        &::after {
+            background: $gray-color;
+        }
+    }
+
+    .socials {
+        border-color: rgba($gray-color, 15%);
+    }
+
+    .tech {
+        color: rgba($gray-color, 70%);
+    }
+}
+
+.footer {
+    padding: 32px 0;
+    background: rgba($gray-color, 60%);
+
+    .logo_dark {
+        display: none;
+    }
+
+    .logo_light {
+        display: block;
+    }
+}
+
+.wrapper {
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.col {
+    margin-top: 62px;
+    max-width: 345px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.text {
+    @include font-tthoves-medium(36px, 1.05);
+    letter-spacing: -0.05em;
+    color: $black-color;
+}
+
+.catalogBtn {
+    margin-top: 42px;
+
+    svg {
+        stroke: $gray-color;
+    }
+}
+
+.nav {
+    max-width: 345px;
+    margin-top: 62px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav_col {
+    flex: 0 1 130px;
+}
+
+.nav_title {
+    @include font-tthoves-medium(11px, 1.4);
+    color: rgba(#8d8d8d, 70%);
+
+    text-transform: uppercase;
+}
+
+.nav_links {
+    // margin-top: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.nav_links_item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    @include font-sfprodisplay-medium(16px, 1.2);
+    letter-spacing: -0.02em;
+    color: $black-color;
+
+    position: relative;
+
+    svg {
+        width: 18px;
+        height: 18px;
+        stroke: $black-color;
+    }
+
+    &::after {
+        content: '';
+        display: block;
+        width: 100%;
+        position: absolute;
+        width: 100%;
+        height: 1px;
+        left: 0;
+        top: calc(100% + 10px);
+        background: $black-color;
+        transform-origin: left center;
+        transform: scaleX(0);
+
+        transition: transform 0.4s ease;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+    }
+}
+
+.socials {
+    margin-top: 62px;
+    padding: 32px 0;
+
+    border-top: 1px solid rgba($black-color, 10%);
+    border-bottom: 1px solid rgba($black-color, 10%);
+}
+
+.btm {
+    margin-top: 32px;
+}
+
+.tech {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    @include font-tthoves-medium(10px, 1.4);
+    color: rgba($black-color, 70%);
+    text-transform: uppercase;
+}
+
+.scrollToTop {
+    margin: 42px auto 0;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    @include font-tthoves-medium(11px, 1.4);
+    color: rgba(#8d8d8d, 70%);
+
+    text-transform: uppercase;
+
+    svg {
+        width: 12px;
+        height: 12px;
+        flex-shrink: 0;
+        stroke: #8d8d8d;
+    }
+}
+
+.copyright {
+    margin-top: 24px;
+    @include font-tthoves-medium(11px, 1.4);
+    color: rgba(#8d8d8d, 70%);
+    text-align: center;
+    text-transform: uppercase;
+}
+
+@include screen-sm {
+    .main {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .col {
+        margin-top: 0;
+        margin-left: 50px;
+    }
+
+    .nav {
+        margin-top: 24px;
+        max-width: 400px;
+        width: 100%;
+    }
+}
+
+@include screen-md {
+    .main {
+        flex-wrap: nowrap;
+    }
+
+    .nav {
+        margin-top: 0;
+        margin-left: 30px;
+        max-width: 345px;
+    }
+
+    .btm {
+        display: flex;
+        gap: 30px;
+    }
+
+    .tech {
+        order: 2;
+    }
+
+    .scrollToTop {
+        margin-right: 0;
+        margin-left: auto;
+        margin-top: 0;
+        order: 3;
+    }
+
+    .copyright {
+        margin-top: 0;
+        order: 1;
+    }
+}
+
+@include screen-lg {
+    .col {
+        margin-left: 70px;
+    }
+    .nav {
+        margin-left: auto;
+    }
+    .tech {
+        font-size: 11px;
+        gap: 16px;
+    }
+
+    @include -screenHeight(600px) {
+        .text {
+            font-size: 36px !important;
+        }
+        .socials {
+            padding-top: 16px;
+            padding-bottom: 16px;
+        }
+    }
+}
+@include screen-xl {
+    .col {
+        max-width: 560px;
+    }
+    .text {
+        font-size: 42px;
+    }
+    .tech {
+        margin-left: 32px;
+    }
+}

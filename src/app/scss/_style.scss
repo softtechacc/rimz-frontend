@@ -1,0 +1,41 @@
+html {
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    font-family: $tthoves-font;
+}
+
+body {
+    background: $gray-light-color;
+}
+
+.container {
+    max-width: $container + ($padding-xxl * 2);
+}
+
+.container {
+    width: 100%;
+    padding: 0 $padding-lg;
+    margin: 0 auto;
+}
+
+.black-theme {
+    background: #0B0B0B;
+}
+
+.smooth-scroll {
+    scroll-behavior: smooth;
+}
+
+@include screen-lg {
+    .container {
+        padding: 0 $padding-xl
+    }
+}
+
+@include screen-xl {
+    .container {
+        padding: 0 $padding-xxl;
+    }
+}

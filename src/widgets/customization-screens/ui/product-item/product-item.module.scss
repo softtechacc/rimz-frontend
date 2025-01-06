@@ -1,0 +1,105 @@
+.root {
+    padding: 4px;
+    border-radius: 20px;
+    background: rgba($black-color, 5%);
+    border: 1px solid transparent;
+
+    cursor: pointer;
+
+    &Selected {
+        background: $black-color;
+
+        .name {
+            color: $gray-color;
+        }
+    }
+}
+
+.image {
+}
+
+.image_container {
+    position: relative;
+    border-radius: 20px;
+    padding-bottom: 100%;
+
+    > img {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 1;
+    }
+}
+
+.selected {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: $gray-color;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    z-index: 2;
+
+    @include font-tthoves-medium(12px, 1.2, -0.04em, $black-color);
+
+    svg {
+        width: 11px;
+        height: 11px;
+        flex-shrink: 0;
+        fill: $black-color;
+    }
+}
+
+.tags {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+
+    display: flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    gap: 6px;
+    z-index: 2;
+}
+
+.tags_item {
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba($gray-color, 30%);
+    backdrop-filter: blur(20px);
+
+    @include font-tthoves-medium(11px, 1, -0.03em, $gray-color);
+}
+
+.content {
+    padding: 20px 16px 16px;
+}
+
+.name {
+    @include font-tthoves-medium(16px, 1, -0.06em, $black-color);
+}
+
+.colors {
+    margin-top: 8px;
+
+    @include font-tthoves-normal(12px, 1.2, -0.04em, $gray-darken-color);
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 7%);
+
+        &Selected {
+            border-color: $gray-color;
+        }
+    }
+
+    .name {
+        color: $gray-color;
+    }
+}

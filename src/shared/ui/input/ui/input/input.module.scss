@@ -1,0 +1,140 @@
+.root {
+    width: 100%;
+}
+
+.title {
+    font: 700 16px/1.2 $default-font;
+    color: #000;
+    user-select: none;
+    margin-bottom: 14px;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    border-radius: 14px;
+    background: #fff;
+
+    &:focus-within {
+        border-color: #ff0000;
+    }
+}
+
+.icon {
+    margin-left: 14px;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    stroke: #292d32;
+    fill: #292d32;
+}
+
+.inputContainer {
+    display: flex;
+    flex-grow: 1;
+    border-radius: inherit;
+
+    position: relative;
+
+    &:focus-within {
+        .placeholder {
+            font-size: 10px;
+            top: 10px;
+            transform: translateY(0);
+        }
+    }
+}
+
+.placeholder {
+    position: relative;
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #EFEEEF;
+    width: calc(100% - 16px);
+
+    @include font-tthoves-medium(14px, 1);
+    color: rgba($gray-darken-color, 70%);
+    letter-spacing: -.03em;
+
+    pointer-events: none;
+    cursor: text;
+
+    transition: 0.2s ease;
+    transition-property: top, transform, font;
+
+    &Active {
+        font-size: 10px;
+        top: 10px !important;
+        transform: translateY(0);
+    }
+}
+
+.input {
+    border-radius: inherit;
+    padding: 0 16px;
+    min-height: 57px;
+
+    @include font-tthoves-medium(14px, 1);
+    letter-spacing: -0.03em;
+    color: $black-color;
+    flex-grow: 1;
+    overflow: hidden;
+
+    width: 100%;
+}
+
+.error {
+    font: 400 13px/1 $default-font;
+    color: #ff0000;
+    margin-top: 4px;
+    padding-left: 6px;
+}
+
+// Modificators
+
+.rootError {
+    .field {
+        border-color: #ff0000;
+        background-color: rgba(#ff0000, 0.05) !important;
+    }
+    .input {
+        color: #ff0000;
+    }
+}
+
+.rootHero {
+    .input {
+        padding-top: 8px;
+    }
+}
+
+.rootTextArea {
+    .input {
+        padding-top: 26px;
+    }
+
+    .inputContainer {
+        &:focus-within {
+            .placeholder {
+                top: 15px;
+            }
+        }
+    }
+
+    .placeholder {
+        &Active {
+            top: 15px !important;
+        }
+    }
+}
+
+.input {
+    &:-webkit-autofill,
+    &:-webkit-autofill:hover,
+    &:-webkit-autofill:focus,
+    &:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 1000px white inset !important;
+    }
+}

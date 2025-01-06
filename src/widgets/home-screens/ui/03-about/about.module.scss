@@ -1,0 +1,114 @@
+.root {
+    padding: 80px 0 50px;
+    position: relative;
+
+    :global(.container) {
+        max-width: 1270px + ($padding-xxl * 2);
+    }
+}
+
+.wrapper {
+    position: relative;
+}
+
+.box {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 0;
+
+    display: none
+}
+
+.content {
+
+}
+
+.suptitle {
+    @include font-tthoves-medium(13px, 1.5);
+    color: $gray-darken-color;
+
+    display: flex;
+    align-items: center;
+    gap: 100px;
+
+    text-transform: uppercase;
+}
+
+.text {
+    margin-top: 44px;
+
+    @include font-tthoves-medium(42px, 1.1);
+    letter-spacing: -.05em;
+    color: rgba($gray-darken-color, 60%);
+}
+
+.small_text {
+    margin-top: 52px;
+    max-width: 191px;
+
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -.03em;
+    color: rgba($gray-color, 60%);
+}
+
+.line {
+    display: block;
+    height: 1px;
+    width: 100%;
+    // background: linear-gradient(to right, rgba($gray-color, 0%) 44%, $gray-color 70%, rgba($gray-color, 0%) 92%);
+    background: $gray-color;
+    opacity: 0.15;
+    transform: translateX(-100%);
+    transform-origin: left center;
+}
+
+.wheel {
+    width: 170px;
+    height: 170px;
+}
+
+@include screen-md {
+    .root {
+        padding: 110px 0;
+    }
+
+    .pl {
+        padding-left: 250px;
+    }
+
+    .box {
+        display: block;
+    }
+}
+
+@include screen-lg {
+    .content {
+        max-width: 865px;
+        width: 100%;
+        margin-left: auto;
+    }
+
+    .text {
+        font-size: 52px;
+    }
+
+    @include -screenHeight(600px) {
+        .root {
+            padding-top: 60px;
+        }
+
+        .text {
+            margin-top: 24px;
+            font-size: 44px;
+        }
+    }
+}
+
+:global(html[lang="ru"]) {
+    @include -screen-sm {
+        .text {
+            font-size: 9vw !important;
+        }
+    }
+}

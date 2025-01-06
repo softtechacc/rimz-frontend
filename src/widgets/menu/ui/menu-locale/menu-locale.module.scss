@@ -1,0 +1,62 @@
+@include darkThemeActive {
+    .locales {
+        background: #262626;
+    }
+
+    .locales_item a {
+        background: rgba($gray-color, 6%);
+    }
+}
+
+.root {
+    position: relative;
+    z-index: 50;
+}
+
+.currentLocale {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+
+    @include font-tthoves-medium(11px, 1.2, normal, $gray-darken-color);
+    text-transform: uppercase;
+
+    svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        stroke: $gray-darken-color;
+    }
+}
+
+.locales {
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    transform: translate(-50%, 12px);
+    padding: 6px;
+    border-radius: 16px;
+    background: $gray-color;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.locales_item a {
+    display: block;
+    min-width: 124px;
+    padding: 14px 12px;
+    border-radius: 10px;
+    background: rgba($gray-light-color, 60%);
+    @include font-tthoves-medium(11px, 1.2, normal, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.root._active {
+    .currentLocale {
+        svg {
+            transform: scaleY(-1);
+        }
+    }
+}

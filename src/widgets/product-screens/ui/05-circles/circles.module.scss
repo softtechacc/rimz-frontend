@@ -1,0 +1,10 @@
+.root {
+    padding: 142px 0;
+    overflow: hidden;
+}
+
+@include screen-lg {
+    .root {
+        padding: 162px 0;
+    }
+}

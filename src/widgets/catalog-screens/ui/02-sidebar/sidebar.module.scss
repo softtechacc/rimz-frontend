@@ -1,0 +1,132 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+}
+
+.tabs_item {
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(12px, 1.4);
+    letter-spacing: -.03em;
+    color: $gray-darken-color;
+
+    &.active {
+        background: $black-color;
+        color: $gray-color;
+    }
+}
+
+.content {
+    margin-top: 16px;
+    padding: 6px;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+
+    flex-grow: 1;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.content_head {
+    padding: 18px 12px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content_left {}
+
+.content_sorting {
+    @include font-tthoves-medium(10px, 1);
+    letter-spacing: -.03em;
+    color: $gray-darken-color;
+    text-transform: uppercase;
+}
+
+.content_name {
+    margin-top: 14px;
+
+    @include font-tthoves-medium(20px, 1);
+    letter-spacing: -.04em;
+    color: $black-color;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex-grow: 1;
+}
+
+.select {
+    &_container {
+        background: $gray-light-color;
+        min-height: 57px;
+
+        position: relative;
+        z-index: 2;
+    }
+
+    &_dropdown {
+        position: relative;
+        inset: auto;
+        background: $gray-light-color;
+        z-index: 2;
+        margin-top: -15px;
+        padding-top: 15px;
+    }
+}
+
+.applyBtn {
+    padding-top: 24px;
+    margin-top: auto;
+    width: 100%;
+
+    button {
+        width: 100%;
+    }
+}
+
+@include darkThemeActive {
+    .tabs_item {
+        background: rgba($gray-color, 5%);
+    
+        &.active {
+            background: $gray-color;
+            color: $black-color;
+        }
+    }
+
+    .content {
+        background: rgba($gray-color, 4%);
+    }
+
+    .select_container {
+        background: rgba($gray-color, 6%);
+    
+        [data-select="value"] {
+            color: $gray-color;
+        }
+    }
+
+    .select_dropdown {
+        background: #212121;
+        [data-select="option"] {
+            color: $gray-color;
+            &:hover {
+                background: darken(#212121, 5%);
+            }
+        }
+    }
+}

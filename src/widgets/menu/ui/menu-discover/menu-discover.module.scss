@@ -1,0 +1,121 @@
+.discover {
+    position: relative;
+}
+
+.discover_image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 180px;
+    height: 200px;
+    border-radius: 14px;
+    overflow: hidden;
+    pointer-events: none;
+
+    background: rgba($black-color, 15%);
+
+    display: none;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+.discover_inner {
+    // position: relative;
+    // z-index: 2;
+    position: relative;
+}
+
+.discover_title {
+    @include font-tthoves-medium(10px, 1.5, normal, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.discover_nav {
+    margin-top: 26px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+}
+
+.discover_link {
+    @include font-tthoves-medium(42px, 1, -0.05em);
+}
+
+@include darkThemeActive {
+    @include screen-xl {
+        .discover_link span::after {
+            background: $gray-color;
+        }
+    }
+}
+
+@include screen-md {
+    .discover_title {
+        text-align: center;
+    }
+    .discover_nav {
+        align-items: center;
+        gap: 36px;
+    }
+    .discover_link {
+        font-size: 62px;
+    }
+}
+
+@include screen-xl {
+    .discover {
+        width: 80vw;
+    }
+    .discover_nav {
+        margin: 8px 0 -18px;
+        gap: 0;
+    }
+    .discover_link {
+        width: 100%;
+        text-align: center;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        span {
+            position: relative;
+            padding: 13px 0;
+
+            &::after {
+                content: "";
+                display: block;
+                width: 100%;
+                height: .05em;
+                background: $black-color;
+                position: absolute;
+                left: 0;
+                top: calc(100% + 0.1em);
+                transform-origin: left center;
+                transform: scaleX(0);
+                transition: transform 500ms ease, background 700ms ease;
+                
+            }
+
+            &:hover::after {
+                transform: scaleX(1);
+            }
+        }
+    }
+    .discover_image {
+        display: block;
+    }
+}
+
+@include screen-xxl {
+    .discover_link {
+        font-size: 72px;
+    }
+}

@@ -1,0 +1,27 @@
+:global(html.dark-theme) {
+    .link:last-child {
+        color: $gray-color;
+    }
+}
+
+.root {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    @include font-tthoves-medium(14px, 1.4);
+    letter-spacing: -.01em;
+    color: rgba($gray-darken-color, 80%);
+
+    &:last-child {
+        color: $black-light-color
+    }
+}

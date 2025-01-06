@@ -1,0 +1,37 @@
+.root {
+    padding-top: 26px;
+    padding-bottom: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.row {
+    display: flex;
+    gap: 16px;
+}
+
+.sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.content {
+    width: 100%;
+}
+
+@include screen-lg {
+    .root {
+        gap: 36px;
+    }
+
+    .content {
+        width: calc(100% - 316px);
+    }
+
+    @include -screenHeight(728px) {
+        .root {
+            padding-top: 12px;
+        }
+    }
+}

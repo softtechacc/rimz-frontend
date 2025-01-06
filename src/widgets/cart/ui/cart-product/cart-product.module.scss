@@ -1,0 +1,155 @@
+.main {
+    display: flex;
+    gap: 20px;
+}
+
+.image {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.info_col {
+    padding-right: 20px;
+    position: relative;
+}
+
+.delivery {
+    @include font-tthoves-medium(12px, 1.2, -0.01em, $gray-darken-color);
+}
+
+.name {
+    // margin-top: 8px;
+    @include font-tthoves-medium(20px, 1.2, -0.03em, $black-color);
+    // height: 90px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.removeBtn {
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    svg {
+        width: 100%;
+        height: 100%;
+        stroke: $black-color;
+    }
+}
+
+.info_row {
+    margin-top: auto;
+    // margin-left: -120px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.price {
+    text-align: right
+}
+
+.price_value {
+    @include font-tthoves-medium(16px, 1, -0.04em, $black-color);
+}
+
+.price_text {
+    margin-top: 12px;
+
+    @include font-tthoves-medium(10px, 1, -.03em, rgba($gray-darken-color, 60%));
+    text-transform: uppercase;
+}
+
+
+.services {
+    margin-top: 26px;
+
+    // display: flex;
+    // align-items: center;
+    // gap: 10px;
+
+    border-radius: 14px;
+    background: rgba($gray-color, 60%);
+
+    padding: 22px 16px;
+}
+
+.services_content {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.services_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+// .services_left {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: flex-start;
+//     gap: 10px;
+// }
+
+.services_title {
+    @include font-tthoves-medium(13px, 1, -.03em, $black-color);
+}
+
+.services_name {
+    @include font-tthoves-medium(10px, 1, -.03em, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.services_price {
+    margin-left: auto;
+    @include font-tthoves-medium(13px, 1, -.03em, $black-color);
+}
+
+.services_removeBtn {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+
+    svg {
+        width: 100%;
+        height: 100%;
+        stroke: $black-color;
+    }
+}
+
+@include darkThemeActive {
+    .services {
+        background: rgba($gray-color, 6%);
+    }
+    .removeBtn,
+    .services_removeBtn {
+        svg {
+            stroke: $gray-color;
+        }
+    }
+}
+
+@include screen-md {
+    .name {
+        font-size: 15px;
+        height: 42px;
+    }
+    .info_row {
+        margin-left: 0;
+    }
+}

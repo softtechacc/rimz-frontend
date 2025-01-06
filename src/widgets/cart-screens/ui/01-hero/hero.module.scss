@@ -1,0 +1,90 @@
+.root {
+    padding: 26px 0 21px;
+}
+
+.header {
+    margin-top: 44px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba($black-color, 15%);
+}
+
+.header_left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+.header_title {
+    @include font-tthoves-medium(42px, 1, -0.05em, $black-color);
+}
+
+.header_items {
+    white-space: nowrap;
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+    @include font-tthoves-medium(12px, 1.2, -0.01em, rgba($black-color, 80%));
+}
+
+.header_right {
+    margin-top: 32px;
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header_link {
+    @include font-tthoves-medium(
+        13px,
+        1.2,
+        -0.01em,
+        rgba($gray-darken-color, 70%)
+    );
+
+    &.active {
+        color: $black-color;
+        cursor: default;
+    }
+}
+
+@include darkThemeActive {
+    .header_items {
+        background: rgba($gray-color, 10%);
+        color: rgba($gray-color, 80%);
+    }
+
+    .header {
+        border-bottom-color: rgba($gray-color, 15%)
+    }
+
+    .header_link.active {
+        color: $gray-color;
+    }
+}
+
+@include screen-md {
+    .header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .header_left {
+        gap: 16px;
+    }
+
+    .header_right {
+        margin-top: 0;
+    }
+}
+
+@include screen-lg {
+    @include -screenHeight(728px) {
+        .root {
+            padding-top: 12px;
+        }
+    }
+}

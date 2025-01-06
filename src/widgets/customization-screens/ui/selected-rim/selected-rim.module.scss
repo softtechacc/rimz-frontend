@@ -1,0 +1,107 @@
+.root {
+    padding: 6px;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: rgba($black-color, 7%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 31px;
+        height: 31px;
+        object-position: center;
+        object-fit: contain;
+        opacity: 0.4;
+    }
+}
+
+.nothing {
+    @include font-tthoves-medium(16px, 1, -0.06em, $black-color);
+}
+
+.text {
+    margin-top: 8px;
+    text-transform: uppercase;
+    @include font-tthoves-medium(
+        10px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 60%)
+    );
+}
+
+.rim {
+    padding: 6px;
+    padding-right: 22px;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.rim_column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rim_image {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.rim_name {
+    @include font-tthoves-medium(16px, 1, -0.06em, $black-color);
+}
+
+.rim_text {
+    @include font-tthoves-medium(
+        10px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 60%)
+    );
+    text-transform: uppercase;
+}
+
+.rim_color {
+    @include font-tthoves-medium(15px, 1, -0.04em, $black-color);
+}
+
+.rim_colorType {
+    text-transform: uppercase;
+    @include font-tthoves-medium(
+        10px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 60%)
+    );
+}
+
+@include darkThemeActive {
+    .root,
+    .rim {
+        background: rgba($gray-color, 7%);
+    }
+
+    .rim_color,
+    .rim_name,
+    .nothing {
+        color: $gray-color;
+    }
+}

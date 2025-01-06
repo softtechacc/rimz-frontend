@@ -1,0 +1,35 @@
+.root {
+    position: relative;
+    transition: background 700ms ease;
+    background: $gray-light-color;
+
+    &:global(.dark-home) {
+        background: $black-light-color;
+    }
+
+    [data-button='search'] {
+        color: $gray-color !important;
+        mix-blend-mode: difference;
+        svg {
+            stroke: $gray-color !important;
+        }
+    }
+    [data-button="locale"] {
+        color: $gray-color !important;
+        mix-blend-mode: difference;
+
+        svg {
+            stroke: $gray-color !important;
+            mix-blend-mode: difference;
+
+        }
+    }
+}
+
+.header {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    // z-index: 10;
+}

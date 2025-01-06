@@ -1,0 +1,57 @@
+.root {
+    padding: 24px;
+    border-radius: 12px;
+    background: $black-color;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.price {
+    @include font-tthoves-medium(24px, 1, -.04em, $gray-color);
+}
+
+.text {
+    margin-top: 10px;
+    @include font-tthoves-medium(10px, 1, -.03em, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.counter {
+    
+}
+
+@include darkThemeActive {
+    .root {
+        background: $gray-color;
+    }
+    .price {
+        color: $black-color;
+    }
+    .counter {
+        [data-class="button"] {
+            background: rgba($black-color, 7%);
+            color: $black-color;
+        }
+        [data-class="value"] {
+            color: $black-color;
+        }
+    }
+}
+
+@include screen-lg {
+    .root {
+        width: 180px;
+        height: 180px;
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding: 20px;
+        padding-top: 16px;
+    }
+
+    .right {
+        align-self: flex-end;
+    }
+}

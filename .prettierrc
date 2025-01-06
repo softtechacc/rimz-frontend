@@ -1,0 +1,23 @@
+{
+    "tabWidth": 4,
+    "semi": true,
+    "printWidth": 80,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "importOrder": [
+        "(^react/?(.*)$)",
+        "(^next/?(.*)$)",
+        "<THIRD_PARTY_MODULES>",
+        "^app/?(.*)$",
+        "^pages/?(.*)$",
+        "^widgets/?(.*)$",
+        "^styles/?(.*)$",
+        "^..?/\\w+$",
+        "(module)?.s?css$",
+        "^images/?(.*)$",
+        "^media/?(.*)$",
+        ".(png|svg|webp|jpe?g|gif|webw|mp4|mp3|avi)$"
+    ],
+    "importOrderSortSpecifiers": true,
+    "plugins": ["@trivago/prettier-plugin-sort-imports"]
+}

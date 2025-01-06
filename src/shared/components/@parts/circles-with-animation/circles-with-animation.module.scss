@@ -1,0 +1,233 @@
+.root {
+    position: relative;
+    padding: 1px 0;
+
+    &::after,
+    &::before {
+        content: '';
+        display: block;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(
+            to right,
+            rgba($gray-color, 0%) 0%,
+            rgba($gray-color, 100%) 26%,
+            rgba($gray-color, 100%) 71%,
+            rgba($gray-color, 0%) 100%
+        );
+        left: 0;
+        opacity: 0.15;
+        position: absolute;
+    }
+
+    &::after {
+        top: 0;
+    }
+
+    &::before {
+        bottom: 0;
+    }
+
+    &Visible {
+        .circle {
+            transform: rotate(0deg) translate(0, 0) !important;
+        }
+    }
+}
+
+.wrapper {
+    max-width: 1260px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.circle {
+    max-width: 100%;
+    width: 360px;
+    transition: transform 0.8s ease;
+
+    @include -screen-lg {
+        &:nth-child(1),
+        &:nth-child(3) {
+            transform: translateX(-100vw) rotate(-90deg);
+        }
+
+        &:nth-child(2) {
+            transform: translateX(100vw) rotate(-90deg);
+        }
+    }
+
+    @include screen-lg {
+        &:nth-child(1) {
+            transform: translateX(-170%) rotate(-90deg);
+        }
+
+        &:nth-child(2) {
+            transform: translateY(150%);
+        }
+
+        &:nth-child(3) {
+            transform: translateX(170%) rotate(90deg);
+        }
+    }
+}
+
+.circle_content {
+    height: 100%;
+    padding: 20px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.circle_index {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba($gray-color, 20%);
+    background: rgba($gray-color, 15%);
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @include font-tthoves-medium(13px, 1.1);
+    letter-spacing: -0.06em;
+    color: $gray-color;
+}
+
+.circle_title {
+    margin-top: 16px;
+
+    @include font-tthoves-medium(20px, 1.1);
+    color: $gray-color;
+}
+
+.circle_subtitle {
+    text-transform: uppercase;
+    margin-top: 8px;
+    @include font-tthoves-medium(10px, 1.4);
+    color: $gray-darken-color;
+}
+
+.circle_text {
+    margin-top: 16px;
+    max-width: 240px;
+    width: 100%;
+
+    @include font-tthoves-normal(13px, 1.4);
+    letter-spacing: -0.03em;
+    color: rgba($gray-color, 80%);
+}
+
+.root.dark {
+    .circleRound {
+        border-color: rgba($black-color, 15%);
+    }
+    .circle_title {
+        color: $black-color;
+    }
+    .circle_subtitle {
+        color: #8d8d8d;
+    }
+    .circle_text {
+        color: rgba($black-color, 80%);
+    }
+    .circle_index {
+        background: rgba($black-color, 5%);
+        color: $black-color;
+    }
+    .catalogBtn {
+        background: $black-color;
+        color: $gray-color;
+
+        svg {
+            stroke: $gray-color;
+        }
+    }
+    &::after,
+    &::before {
+        background: linear-gradient(
+            to right,
+            rgba($black-color, 0%) 0%,
+            rgba($black-color, 100%) 26%,
+            rgba($black-color, 100%) 71%,
+            rgba($black-color, 0%) 100%
+        );
+    }
+}
+
+@include screen-xs {
+    .circle_content {
+        padding: 42px 58px;
+    }
+
+    .circle_index {
+        width: 52px;
+        height: 52px;
+    }
+
+    .circle_title {
+        margin-top: 42px;
+        font-size: 24px;
+    }
+
+    .circle_text {
+        margin-top: 24px;
+    }
+
+    .catalogBtn {
+        margin-top: 24px;
+    }
+}
+
+@include screen-md {
+    .wrapper {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .circle {
+        flex: 0 0 355px;
+
+        &:last-child {
+            margin-top: -48px;
+        }
+    }
+}
+
+@include screen-xl {
+    .wrapper {
+        flex-wrap: nowrap;
+    }
+    .circle {
+        flex: 0 0 calc(100% / 3);
+        max-width: 420px;
+
+        margin-top: 0 !important;
+    }
+}
+
+@include screen-xxl {
+    .circle_title {
+        font-size: 32px;
+        margin-top: 45px;
+    }
+
+    .circle_subtitle {
+        font-size: 11px;
+    }
+
+    .circle_text {
+        margin-top: 32px;
+        font-size: 16px;
+    }
+}

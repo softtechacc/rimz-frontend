@@ -1,0 +1,42 @@
+.root {
+    padding: 21px 0 142px;
+}
+
+.wrapper_right {
+    margin-top: 62px;
+}
+
+@include screen-lg {
+    .root {
+        padding-top: 31px;
+    }
+
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .wrapper_left {
+        width: calc(100% - 410px);
+    }
+
+    .wrapper_right {
+        margin-top: 0;
+        width: 380px;
+    }
+}
+
+@include screen-xl {
+    .wrapper_left {
+        width: calc(100% - 430px);
+    }
+    .wrapper_right {
+        width: 400px;
+    }
+}
+
+@include screen-xxl {
+    .wrapper_left {
+        max-width: calc(100% - 488px);
+    }
+}

@@ -1,0 +1,34 @@
+.root {
+    padding: 10px 0 70px;
+    overflow: hidden;
+}
+
+.head {
+    padding-left: 40px;
+    padding-bottom: 130px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.head_icon {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    object-position: center
+}
+
+.head_title {
+    @include font-tthoves-normal(15px, 1.4);
+    letter-spacing: -0.03em;
+    color: rgba($gray-color, 60%);
+
+    max-width: 191px;
+}
+
+@include screen-lg {
+    .root {
+        padding: 90px 0;
+    }
+}

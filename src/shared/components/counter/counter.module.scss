@@ -1,0 +1,60 @@
+.root {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(15px, 1);
+    letter-spacing: -0.02em;
+    color: $black-color;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:disabled {
+        color: rgba($gray-darken-color, 70%);
+        cursor: default;
+    }
+}
+
+.value {
+    @include font-tthoves-medium(15px, 1);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.gray {
+    .button {
+        background: rgba($gray-color, 7%);
+        border: 1px solid rgba($gray-color, 20%);
+        color: $gray-color;
+    }
+
+    .value {
+        color: $gray-color;
+    }
+}
+
+@include darkThemeActive {
+    .root:not(.gray) {
+        .button {
+            border: 1px solid rgba($gray-color, 7%);
+            color: $gray-color;
+
+            &:disabled {
+                color: rgba($gray-darken-color, 70%);
+            }
+        }
+
+        .value {
+            color: $gray-color;
+        }
+    }
+}

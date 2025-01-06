@@ -1,0 +1,564 @@
+{
+    "meta": {
+        "description": "Pērciet kaltus riteņus savai automašīnai. Augsta kvalitāte un stils.",
+        "ogTitle": "Kalti riteņi Rimz Me – Viegls un izturīgs"
+    },
+    "rims": "Diski",
+    "rimsCap": "Rims cap",
+    "cart": "Grozs",
+    "catalog": "Katalogs",
+    "new": "Jauns",
+    "differentRimSize": "Visiem izmēriem",
+    "optional": "Optional",
+    "notRecommended": "Not recommended",
+    "moreInformation": "Vairak informācijas",
+
+    "modular": "Saliktais disks",
+    "monoblock": "Monobloks",
+    "allDesign": "Visi diski",
+
+    "search": "Meklēšana",
+
+    "from": "From",
+    "to": "To",
+
+    "home": "Home",
+
+    "all": "All",
+
+    "prev": "Iepriekšējais",
+    "next": "Nākamais",
+
+    "selected": "Atlasīts",
+    "basic": "Basic",
+    "customColor": "Индвидуальный цвет",
+    "fullscreen": "Full screen",
+
+    "set": "Ielikt grozā",
+
+    "galleryInfo": "Fotogrāfijai ir informatīvs raksturs uz diskā var tikt parādītas papild opcijas",
+
+    "pagination": {
+        "prev": "Iepriekšējais",
+        "next": "Nākamais"
+    },
+
+    "buttons": {
+        "tryItOut": "Pameginat tagad",
+        "contactUs": "Sazinaties ar mums",
+        "customizeRims": "Customize Rims",
+        "select": "Select",
+        "learnMore": "Learn More",
+        "change": "Change",
+        "close": "Закрыть",
+        "goToCatalog": "Go to catalog"
+    },
+
+    "case": {
+        "viewProject": "Dodieties uz projektu"
+    },
+
+    "theme": {
+        "lightMode": "Gaišais fons",
+        "darkMode": "Tumšais fons"
+    },
+
+    "filters": {
+        "allRims": "Visi diski",
+        "byCar": "Pēc auto",
+        "bySize": "Pēc izmēra",
+        "sorting": "Šķirot pēc",
+        "filter": "Šķirot",
+
+        "factoryRecommended": "Factory recommended",
+
+        "applyBtn": "Meklēt",
+
+        "mark": "Marka",
+        "model": "Modelis",
+        "year": "Gads",
+        "year_of_issue": "Gads",
+        "modification": "Modifikācija",
+        "diameter": "Diametrs",
+        "type": "Tips",
+        "color": "Krāsa",
+        "pcd": "PCD",
+        "width": "Platums",
+        "et": "ET (Outreach)",
+        "different_width_wheels": "Different width wheels",
+
+        "popularModels": "Populāri modeļi",
+        "newProducts": "Jaunas preces",
+        "recommendations": "Recommendations"
+    },
+
+    "contactForm": {
+        "title": "Vai jums ir jautājumi? Nepieciešama palīdzība izvēlē? ",
+        "text": "Sazinieties ar mūsu ekspertu komandu, un mēs piemeklēsim ideālos diskus jūsu automašīnai.",
+        "name": "Vārds Uzvārds",
+        "email": "E-Mail",
+        "message": "Teksts",
+        "sendBtn": "Nosūtīt",
+        "privacyText": "Noklikšķinot uz pogas  NOSŪTĪT, jūs piekrītat datu apstrādes noteikumiem",
+        "privacyPolicy": "Privātuma politika"
+    },
+
+    "breadcrumbs": {
+        "home": "Mājas lapa",
+        "terms": "Terms",
+        "catalog": "Disku katalogs",
+        "about": "Par mums",
+        "cases": "Mūsu darbi",
+        "casesDetail": "Детали проекта"
+    },
+
+    "services": {
+        "title": "Papildopcijas",
+        "showAllServices": "Skatit visas opcijas",
+        "data": [
+            {
+                "title": "Rims polishing",
+                "text": "Gives your rims a unique look, can be applied to individual elements of the rims",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Chrome plating",
+                "text": "Adds individuality and uniqueness to the car",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Brushing",
+                "text": "Hand sanding followed by covering with tinting varnish",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Branded plate",
+                "text": "Stainless steel branded plaque mounted on the rim of the wheel.",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Individual engraving",
+                "text": "Individual engraving of any words and symbols on the surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "False bolts",
+                "text": "Simulate a composite disk and add accents to the design of the model",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Anodizing",
+                "text": "Electroplating of the aluminum surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Complex painting",
+                "text": "Multi-color painting, satin colors",
+                "price": "+$200.00"
+            }
+        ]
+    },
+
+    "menu": {
+        "discover": "Navigācija",
+        "nav": [
+            {
+                "name": "Disku katalogs",
+                "image": "/img/menu/catalog.jpg",
+                "href": "/catalog"
+            },
+            {
+                "name": "Mūsu darbi",
+                "image": "/img/menu/cases.jpg",
+                "href": "/cases"
+            },
+            {
+                "name": "Par mums",
+                "image": "/img/menu/about.jpg",
+                "href": "/about"
+            }
+        ],
+        "subnav": [
+            {
+                "name": "Priekšrocības",
+                "text": "Mūsu uzņēmuma unikālās priekšrocības",
+                "href": "/#advantages"
+            },
+            {
+                "name": "Ražošana",
+                "text": "Kā mēs izgatavojam diskus",
+                "href": "/#production"
+            },
+            {
+                "name": "FAQ",
+                "text": "Mēs atbildēsim uz visiem jautājumiem",
+                "href": "/#faq"
+            },
+            {
+                "name": "Mūsu kontakti",
+                "text": "Tiešsaistē 24/7",
+                "href": "/about#contacts"
+            }
+        ]
+    },
+
+    "cartModal": {
+        "title": "Jūsu grozs",
+        "expectDelivery": "Expected delivery date of",
+        "additionalService": "Additional services",
+        "total": "Summa",
+        "goToTheCart": "Iet uz grozu",
+        "placeAnOrder": "Noformet pasūtījumu"
+    },
+
+    "priceNumbers": {
+        "1": "Cena par 1 komplektu",
+        "2": "Cena par 2 komplektiem",
+        "3": "Cena par 3 komplektiem",
+        "4": "Cena par 4 komplektiem",
+        "5": "Cena par 5 komplektiem"
+    },
+
+    "map": {
+        "ourOffice": "Mūsu birojs",
+        "viewOnMap": "View on map",
+        "selected": "Selected",
+        "openOffice": "The office is open"
+    },
+
+    "header": {
+        "searchRims": "Meklēšana",
+        "nav": [
+            { "name": "Disku katalogs", "href": "/catalog" },
+            { "name": "Par mums", "href": "/about" },
+            { "name": "Mūsu darbi", "href": "/cases" },
+            { "name": "Sazinaties ar mums", "href": "#contact-us" },
+            { "name": "FAQ", "href": "/#faq" }
+        ],
+        "craftLab": "Craft Lab"
+    },
+
+    "footer": {
+        "text": "Vai jums ir jautājumi? Nepieciešama palīdzība izvēlē? Sazinieties ar mūsu ekspertu komandu, un mēs piemeklēsim ideālos diskus jūsu automašīnai.",
+        "nav": [
+            {
+                "title": "Lorem 1",
+                "links": [
+                    { "name": "Par mums", "href": "/about" },
+                    { "name": "Priekšrocības", "href": "/#advantages" },
+                    { "name": "Ražošana", "href": "/#production" },
+                    { "name": "FAQ", "href": "/#faq" }
+                ]
+            },
+            {
+                "title": "Lorem 2",
+                "links": [
+                    { "name": "Maksājums", "href": "/#faq-payment" },
+                    { "name": "Piegāde", "href": "/#faq-delivery" },
+                    { "name": "Atgriešana", "href": "/#faq-returns" },
+                    { "name": "Sazinaties ar mums", "href": "/about#contacts" }
+                ]
+            }
+        ],
+        "copyright": "© Copyright Rimz 2024",
+        "securityPolicy": "Privātuma politika",
+        "securityPolicyMob": "Privātuma politika",
+        "cookiePolicy": "Sīkdatņu izmantošanas politika",
+        "termsCondition": "Lietošanas noteikumi",
+        "scrollToTop": "Uz augšu"
+    },
+
+    "homePage": {
+        "meta": {
+            "title": "Nopirkt kaltos diskus - Rimz Me",
+            "description": "Rimz kaltu automašīnu disku ražošana un tirdzniecība"
+        },
+        "hero": {
+            "title": "MĒS RAŽOJAM KALTOS DISKUS",
+            "text": "Mēs lepojamies ar to, ka piedāvājam tirgū vislabākos kaltos diskus. Mūsu pieredze un tieksme pēc kvalitātes nodrošina nepārspējamus produktus jūsu automašīnai.",
+            "ourCases": "Mūsu darbi"
+        },
+        "form": {
+            "suptitle": "Lorem Ipsum",
+            "title": "Disku izvēle",
+            "search": "Meklēšana",
+            "text": "Nepieciešama palīdzība?",
+            "contactUs": "Sazinaties ar mums"
+        },
+        "trusted": {
+            "title": "Надежные отраслевые связи"
+        },
+        "about": {
+            "suptitle": "Par mums",
+            "text": "Mūsu kaltie diski tiek ražoti, izmantojot progresīvas tehnoloģijas un augstas kvalitātes materiālus, kas nodrošina to vieglumu, izturību un modernu dizainu",
+            "small_text": "Izvēlieties kādu no 550 disku modeļiem"
+        },
+        "advantages": {
+            "suptitle": "Mūsu priekšrocības",
+            "title": "Lorem ipsum dolor sit amet",
+            "data": [
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Atklājiet visu sava transportlīdzekļa potenciālu ar diskiem, kas paredzēti lielam ātrumam. Kvalitātes, izturības un uzticamības garantija.",
+                    "name": "Kvalitāte"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Mūsu vietnē jūs varat izvēlēties savu automašīnas modeli, lejupielādēt disku modeļus un pielaikot tos 360° leņķī. Tas palīdzēs jums izdarīt pareizo izvēli pirms iegādes.",
+                    "name": "Interaktīvs"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Ja jūsu automašīnai vēl ir garantijas periods, tad mūsu kaltie diski palīdzēs to saglabāt.",
+                    "name": "Garantija"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Katalogā ir pieejams 550 dizainu un unikāla iespēja izveidot savu dizainu. Mūsu 3D mākslinieki un tehnologi var izveidot unikālu dizainu pēc jūsu pasūtījuma. Īstenojam jebkuru no jūsu idejām un vēlmēm, realizējot tās dzīvē.",
+                    "name": "Visas pozīcijas"
+                }
+            ]
+        },
+        "product": {
+            "suptitle": "Mūsu produkts",
+            "title": "Sertificēta Rimz kalto disku ražošana",
+            "text": "Mēs cenšamies īstenot jebkuru no jūsu idejām un vēlmēm.",
+            "from": "Сena no"
+        },
+        "circles": {
+            "title": "Lorem ipsum dolor sit amet amet sit dolor ipsum lorem"
+        },
+        "case": {
+            "projects": "Projekti",
+            "title": "Mūsu darbi",
+            "viewAllCases": "Skatīt visus darbus",
+            "viewProject": "Dodieties uz projektu"
+        },
+        "customization": {
+            "workshop": "Workshop",
+            "title": "Izmēģināt riteņus tiešsaistē",
+            "suptitle": " Izvēlieties kaltos riteņus un norādiet krāsu.",
+            "personalization": "Personalizēšana"
+        },
+        "highTech": {
+            "suptitle": "AUGSTO TEHNOLOĢIJU KALŠANAS PROCESS",
+            "text": "Rimz ir uzņēmums, kas ražo kaltus diskus un tie tiek izgatavoti pašu ražotnē.",
+            "data": [
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Dizains",
+                    "subtitle": "Izvēlieties diskus no kataloga vai nosūtiet pieprasījumu",
+                    "text": "Pārlūkojiet mūsu katalogu un atrodiet savai automašīnai ideālos diskus. Ja nepieciešama konsultācija, lūdzu, nosūtiet pieprasījumu. Varat arī zvanīt pa tālruni +37120708708, izmantot Whatsapp vai Telegram, un mēs jums palīdzēsim"
+                },
+                {
+                    "media": "/media/rim-dev.mp4",
+                    "duration": 5500,
+                    "title": "Izstrāde",
+                    "subtitle": "Mēs ar jums sazināsimies",
+                    "text": "Mūsu speciālisti sazināsies ar jums, lai precizētu visas detaļas. Mēs noskaidrosim, kāda veida mašīna jums ir un kādas papildu funkcijas jums ir nepieciešamas"
+                },
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Vienkāršs pasūtīšanas process",
+                    "subtitle": "Veicam pasūtījumu",
+                    "text": "Mēs apstrādāsim jūsu pasūtījumu un sāksim tā izpildi"
+                }
+            ]
+        },
+        "faq": {
+            "title": "Bieži uzdotie jautājumi"
+        }
+    },
+
+    "aboutPage": {
+        "hero": {
+            "title": "Par mums",
+            "text": "Mēs specializējamies augstākās kvalitātes kaltu disku ražošanā. Mūsu pieredze un apņemšanās ieviest jauninājumus ļauj mums radīt produktus, kas apvieno izcilu veiktspēju un modernu dizainu. Mēs piedāvājam unikālu risinājumu jūsu automašīnai.",
+            "explore": "Lasit par mums"
+        },
+        "about": {
+            "suptitle": "Par mums",
+            "text": "Mūsu pieredze un apņemšanās ieviest jauninājumus ļauj mums radīt produktus, kas apvieno izcilu veiktspēju un modernu dizainu",
+            "tags": [
+                "Globālais pārklājums",
+                "Nepārspējama kvalitāte",
+                "Ekspertu atbalsts"
+            ],
+            "slogan": {
+                "title": "Rimz, Sajūtiet spēku un stilu katrā pagriezienā",
+                "text": "Mēs lepojamies ar to, ka piedāvājam tirgū vislabākos kaltos diskus. Mūsu pieredze un tieksme pēc kvalitātes nodrošina nepārspējamus produktus jūsu automašīnai.",
+                "title_2": "MĒS RAŽOJAM KALTOS DISKUS",
+                "text_2": "Izvēlieties kādu no 550 disku modeļiem un pielaikojiet to 360° konstruktorā vai pasūtiet savu unikālo individuālo dizainu. Ar daudzu gadu pieredzi un apņemšanos nodrošināt kvalitāti mēs piedāvājam saviem klientiem vislabākos kaltos diskus. Mūsu misija – lai klients saņemtu augstas kvalitātes produktu, kam var pievienot papildu funkcijas un ar ko var vizuāli uzlabot savu automašīnu. Diski apvieno izcilu ātrumu, kvalitāti un izturību, uzticamību un satriecošu izskatu."
+            }
+        },
+        "team": {
+            "suptitle": "Наша команда",
+            "title": "Get to know the people that get it all done",
+            "text": "С многолетним опытом и приверженностью к качеству, мы предлагаем нашим клиентам лучшие кованые диски",
+            "bottom_text": "Наша миссия – чтобы клиент получил высококлассный продукт, где может добавить дополнительные функции и улучшить визуально свой автомобиль",
+            "data": [
+                {
+                    "name": "Hugo Sans",
+                    "position": "Founder",
+                    "img": "/img/about/team-1.jpg"
+                },
+                {
+                    "name": "Kwame Mbeki",
+                    "position": "Customization Specialist",
+                    "img": "/img/about/team-2.jpg"
+                },
+                {
+                    "name": "Matteo Dubois",
+                    "position": "Customer Experience Manager",
+                    "img": "/img/about/team-3.jpg"
+                }
+            ]
+        },
+        "trusted": {
+            "title": "Надежные отраслевые связи"
+        },
+        "contact": {
+            "title": "Mūsu atrašanās vieta",
+            "ourOffice": " "
+        }
+    },
+
+    "notFoundPage": {
+        "notFound": "Lapa nav atrasta",
+        "text": "Atvainojiet, šī lapa, iespējams, ir izdzēsta vai pārvietota uz citu adresi",
+        "goToMain": "Dodieties uz galveno lapu"
+    },
+
+    "searchPage": {
+        "resultsFor": "Results for"
+    },
+
+    "casesPage": {
+        "page": "Mūsu darbi",
+
+        "projects": "Projects",
+        "previousProject": "Iepriekšējais",
+        "nextProject": "Nākamais"
+    },
+
+    "catalogPage": {
+        "meta": {
+            "title": "Rimz Me kalti riteņi – viegli un izturīgi. – Rimz | rimz.me",
+            "description": "Kaltie diski visām automašīnu markām"
+        },
+        "page": "Rims catalog",
+
+        "title": "Forged rims",
+        "products": "products",
+        "text": "Izvēloties kaltos riteņus, parametros norādiet konkrēto veidu un izmēru"
+    },
+
+    "productPage": {
+        "meta": {
+            "title": "Rimz Me kalti riteņi – viegli un izturīgi. – Rimz | rimz.me",
+            "description": "Izsmalcināti un izturīgi premium klases kaltie diski jūsu automašīnai. Ideāla dizaina un augstas funkcionalitātes kombinācija padara šos kaltos diskus par perfektu izvēli. Pieejamie diametri: R18, R19, R20, R21, R22, R23, R24"
+        },
+        "page": "Rims catalog",
+        "description_content": "Izsmalcināti un izturīgi premium klases kaltie diski jūsu automašīnai. Ideāla dizaina un augstas funkcionalitātes kombinācija padara šos kaltos diskus par perfektu izvēli.",
+        "haveQuestion": "VAI IR JAUTĀJUMS? Rakstiet <a target='_blank' href='https://wa.me/37120708708'>WhatsApp +37120708708</a>",
+        "description": "Apraksts",
+        "available": "Pieejams",
+        "contactText": "Ja jums ir kādi jautajumi, jus varat",
+        "contactUs": "Sazināties ar mums",
+        "addToCart": "Ielikt grozā",
+        "parameters": "Disku parametri",
+        "diameters": "Pieejamie diametri",
+        "colorPalette": "Pieejama krāsa",
+        "colorPaletteText": "Помимо двух базовых цветов, есть возможность покрасить диск в 8 индивидуальных цветов.",
+        "baseColor": "Базовый цвет",
+
+        "forgedCaps": "Disku vāciņi",
+        "popularRims": "Populārie diski"
+    },
+
+    "cartPage": {
+        "orderSent": "Pasūtījums nosūtīts",
+        "rimsCatalog": "Rims catalog",
+        "page": "Grozs",
+        "items": "produkti",
+        "yourOrder": "Grozs",
+        "checkoutPayment": "Pasūtījuma noformēšana",
+        "code": "Code",
+        "deleteOrder": "Iztukšot grozu",
+        "summary": "Kopsavilkums",
+        "itemForTotal": "Preces grozā",
+        "shippingCosts": "Shipping costs",
+        "total": "Kopā",
+        "continueOrdering": "Continue ordering",
+        "specifyCar": "Please specify your car model",
+        "placeAnOrder": "Noformet pasūtījumu",
+        "needHelp": "<a href=\"#\" target=\"_blank\"> Radušas problēmas? </a>",
+        "terms": "Noklikšķinot uz pogas, jūs piekrītat <a href=\"/terms\" target=\"_blank\">datu apstrādes</a> noteikumiem",
+        "completeFields": "Lūdzu, aizpildiet tālāk",
+        "contactInformation": "Kontaktinformācija",
+        "payMethod": "Lūdzu, norādiet savu maksājuma veidu",
+        "shippingMethod": "Lūdzu, izvēlieties piegādes veidu",
+        "shippingAddress": "Piegādes adrese",
+        "pickupInStore": "Pašizvešana",
+        "transportationCompany": "Transportation company",
+        "courierDelivery": "Courier delivery",
+        "changeStoreBtn": "Change store",
+        "cardDetails": "Card Details",
+        "physicalPerson": "Physical person",
+        "legalEntity": "Legal entity",
+        "creditCard": "Credit card",
+        "payByBank": "Apmaksa ar rēķinu",
+        "byCardOrCash": "By card or cash",
+        "firstname": "Vārds Uzvārds",
+        "email": "E-Mail",
+        "inStorePayment": "In-store payment",
+        "cardNumber": "Card number",
+        "cardholderName": "Cardholder’s name",
+        "date": "Date (MM/YY)",
+        "cvv": "CVV/CVC",
+        "redirect": "You’ll will be redirected to the payment page after order review",
+        "provideEmail": "Please provide your email address so that we can send you an invoice",
+        "getAnInvoice": "Get an invoice",
+        "tin": "TIN (Taxpayer Identification Number)",
+        "psrn": "PSRN (Principal State Registration Number)",
+        "bic": "BIC (Bank Identification Code)",
+        "accountNumber": "Account number",
+        "reverseInvoice": "Reverse invoice",
+        "companyName": "Company name",
+        "companyNumber": "Company registration number",
+        "companyEmail": "Company email",
+        "companyAddress": "Company address",
+        "comment": "Pasūtījuma komentārs"
+    },
+
+    "customization": {
+        "nothing": "There's nothing",
+        "capsNotSelected": "Rims forged caps not selected",
+        "rimNotSelected": "Rims not selected",
+        "selectType": "Izvēlieties diska veidu",
+        "selectedRims": "Atlasīts",
+        "selectedRimsCap": "Selected rims forged cap",
+        "purchase": "Nopirkt",
+        "totalValue": "Kopēja summa"
+    },
+
+    "invoice": {
+        "title": "Invoice",
+        "issue_date": "Issue date",
+        "due_date": "Due date",
+        "currency": "Currency",
+        "phone": "Phone",
+        "details": "Invoice details",
+        "qty": "Qty",
+        "description": "Description",
+        "price": "Price",
+        "amount": "Amount",
+        "shippingCosts": "Shipping costs",
+        "tax": "Tax",
+        "total": "Total",
+        "toPay": "To pay",
+        "payNow": "Pay now",
+        "downloadPdf": "Download PDF",
+        "emailed": "Your invoice has also been emailed"
+    }
+}

@@ -1,0 +1,144 @@
+@include darkThemeActive {
+    .title img {
+        background: $black-light-color;
+    }
+    .title_wheel_dark {
+        opacity: 1 !important;
+    }
+    .title_wheel_light {
+        opacity: 0 !important;
+    }
+    .goToMain {
+        background: $gray-color;
+        color: $black-color;
+        svg {
+            stroke: $black-color;
+        }
+    }
+}
+
+.root {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+
+    @include font-tthoves-normal(200px, 1);
+    letter-spacing: -.04em;
+
+    strong {
+        position: relative;
+        width: 1.22em;
+        height: 1.22em;
+        margin: 0 -0.17em;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+
+        z-index: 2;
+        background: $gray-light-color;
+        border-radius: 50%;
+
+        animation: rotationLoop 10s linear infinite;
+    }
+
+    span {
+        position: relative;
+        z-index: 1;
+
+        @include textGradient(
+            linear-gradient(175deg, $black-color -39%, rgba($black-color, 0%) 170%)
+        );
+
+        &:first-of-type {
+            transform: rotate(-8deg);
+        }
+
+        &:last-of-type {
+            transform: rotate(8deg);
+        }
+    }
+
+    &_wheel {
+        &_light {
+            position: relative;
+        }
+        &_dark {
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+    }
+}
+
+.content {
+    margin-top: 32px;
+    max-width: 294px;
+    
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+.subtitle {
+    @include font-tthoves-medium(16px, 1.4);
+    letter-spacing: -.01em;
+    color: $black-color;
+}
+
+.text {
+    margin-top: 14px;
+    @include font-tthoves-medium(14px, 1.4);
+    letter-spacing: -.03em;
+    color: rgba($gray-darken-color, 70%);
+}
+
+.goToMain {
+    margin: 24px auto 0;
+
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: $black-color;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    @include font-tthoves-medium(14px, 1);
+    letter-spacing: -.03em;
+    color: $gray-color;
+
+    min-height: 36px;
+
+    svg {
+        width: 12px;
+        height: 12px;  
+        flex-shrink: 0;
+        stroke: $gray-color;
+    }
+}
+
+@keyframes rotationLoop {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@include -screen-sm {
+    .title {
+        font-size: 140px;
+    }
+}

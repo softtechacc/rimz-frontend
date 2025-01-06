@@ -1,0 +1,171 @@
+.ms {
+    position: relative;
+
+    &.active {
+        .ms_icon {
+            transform: scaleY(-1);
+        }
+    }
+
+    &.filled {
+        .ms_placeholder {
+            font-size: 10px;
+            text-transform: uppercase;
+        }
+    }
+}
+
+.ms_button {
+    min-height: 57px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: $gray-light-color;
+
+    cursor: pointer;
+}
+
+.ms_left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ms_placeholder {
+    @include font-tthoves-medium(14px, 1, -0.03em, $gray-darken-color);
+}
+
+.ms_dropdown {
+    background: $gray-light-color;
+    z-index: 2;
+    padding: 14px 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &:not(.absolute) {
+        margin-top: -14px;
+        border-radius: 0 0 14px 14px;
+    }
+
+    &.absolute {
+        min-width: 100%;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        transform: translateY(16px);
+        border-radius: 14px;
+    }
+}
+
+.ms_dropdown_item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ms_icon {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-position: center;
+        object-fit: contain;
+    }
+}
+
+.dropdown_title {
+    @include font-tthoves-medium(10px, 1);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+    text-transform: uppercase;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    &.removing .list_item:hover img {
+        &:first-child {
+            opacity: 1;
+        }
+        &:last-child {
+            opacity: 0;
+        }
+    }
+}
+
+.list_item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    height: 32px;
+    min-width: 56px;
+
+    padding: 4px 8px;
+    border-radius: 10px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(12px, 1);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    img {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+
+        &:first-child {
+            opacity: 0;
+        }
+    }
+
+    strong {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+        position: relative;
+    }
+
+    &.active {
+        background: $black-color;
+        color: $gray-color;
+    }
+}
+
+@include darkThemeActive {
+    .ms:not(.static) {
+        .ms_button {
+            background: rgba($gray-color, 6%);
+
+            [data-select='value'] {
+                color: $gray-color;
+            }
+        }
+
+        .ms_dropdown {
+            background: #212121;
+        }
+        .list_item {
+            background: rgba($gray-color, 10%);
+        }
+
+    }
+}

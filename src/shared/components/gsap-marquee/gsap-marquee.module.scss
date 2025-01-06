@@ -1,0 +1,19 @@
+.root {
+    display: flex;
+
+    &_to-down {
+        .marquee_item {
+            transform: translateY(-100%);
+        }
+    }
+
+    &_to-right {
+        .marquee_item {
+            transform: translateX(-100%);
+        }
+    }
+}
+.wrapper {
+    display: flex;
+    flex-shrink: 0;
+}

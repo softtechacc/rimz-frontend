@@ -1,0 +1,50 @@
+.root {
+    padding: 4px;
+    border-radius: 16px;
+    background: rgba($gray-color, 15%);
+    backdrop-filter: blur(30px);
+
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    padding: 5px 15px;
+}
+
+.container {
+    width: calc(100% - 90px);
+}
+
+.content_text {
+    @include font-tthoves-demibold(9px, 1);
+    color: rgba($gray-color, 70%);
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+.content_row {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.content_slide {
+    @include font-tthoves-demibold(14px, 1);
+    color: $gray-color;
+}
+
+.content_progressbar {
+    width: 14px;
+    height: 14px;
+}
+
+.swiper_image {
+    height: 54px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}

@@ -1,0 +1,283 @@
+.root {
+    overflow: auto;
+    background: transparent !important;
+
+    :global(.container) {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        max-width: 1386px + ($padding-xxl * 2);
+    }
+}
+
+.circle {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.circle_container {
+    position: absolute;
+    right: 2%;
+    top: 2%;
+
+    display: block;
+    border-radius: 50%;
+    background: $gray-color;
+
+    transition: background 700ms ease;
+}
+
+.modal {
+    flex-grow: 1;
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.modal_inner {
+    padding: 0 8px 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    padding: 26px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.header_logo {
+    width: 78px;
+    position: relative;
+
+    &_dark,
+    &_light {
+        transition: opacity 700ms ease;
+        width: 100%;
+    }
+
+    &_light {
+        position: absolute;
+        left: 0;
+        top: 0;
+        opacity: 0;
+    }
+}
+
+.header_locales {
+    margin-left: auto;
+}
+
+.header_closeBtn {
+    width: 24px;
+    height: 24px;
+
+    svg {
+        width: 100%;
+        height: 100%;
+        stroke: $black-color;
+        transition: stroke 700ms ease;
+    }
+}
+
+/* Discover */
+.column {
+    margin-top: 50px;
+}
+
+/* Theme */
+.discover {
+    position: relative;
+    z-index: 1;
+}
+.theme {
+    margin-top: 36px;
+    position: relative;
+    z-index: 2;
+}
+.row {
+    margin-top: 75px;
+}
+/* Nav */
+.subnav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.subnav_item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.subnav_item_title {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    @include font-tthoves-medium(14px, 1.2, -0.04em, $black-color);
+    transition: color 700ms ease;
+
+    svg {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+        stroke: $black-color;
+        transition: stroke 700ms ease
+    }
+}
+
+.subnav_item_text {
+    @include font-tthoves-medium(10px, 1.3, normal, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.socials {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid rgba($black-color, 15%);
+}
+
+@include darkThemeActive {
+    .circle_container {
+        background: #1E1E1E;
+    }
+    .subnav_item_title {
+        color: $gray-color;
+    
+        svg {
+            stroke: $gray-color;
+        }
+    }
+    .header_closeBtn {
+        svg {
+            stroke: $gray-color;
+        }
+    }
+    &:hover .products_item::after {
+        background: #1E1E1E;
+    }
+    .header_logo {
+        &_light {
+            opacity: 1;
+        }
+        &_dark {
+            opacity: 0;
+        }
+    }
+}
+
+@include screen-md {
+    .column {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex-grow: 1;
+    }
+    .discover_title {
+        text-align: center;
+    }
+    .discover_nav {
+        align-items: center;
+        gap: 36px;
+    }
+    .discover_link {
+        font-size: 62px;
+    }
+    .theme {
+        justify-content: center;
+    }
+    .subnav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+@include screen-xl {
+    .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    .subnav {
+        max-width: 846px;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .socials {
+        max-width: 306px;
+        margin-top: 0;
+        padding-top: 0;
+        border: none;
+        width: 100%;
+    }
+
+    .products {
+        margin-top: 42px;
+        display: flex;
+        gap: 18px;
+        height: 100px;
+        overflow: hidden;
+        flex-flow: row wrap;
+
+        &:hover .products_item::after {
+            opacity: 0.6;
+        }
+    }
+
+    .products_item {
+        width: 90px;
+        flex-grow: 1;
+        flex-shrink: 0;
+
+        position: relative;
+
+        cursor: pointer;
+
+        &:hover::after {
+            opacity: 0 !important;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 10px;
+        }
+
+        &::after {
+            content: "";
+            display: block;
+            background: rgba($gray-color, 60%);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            opacity: 0;
+            transition: opacity 300ms ease, background 700ms ease;
+        }
+    }
+}
+
+@include screen-xxl {
+    .discover_link {
+        font-size: 72px;
+    }
+}

@@ -1,0 +1,87 @@
+.root {
+    display: block;
+    padding: 4px;
+    border-radius: 20px;
+    background: rgba($gray-color, 60%);
+
+    overflow: hidden;
+
+    font-size: 16px;
+}
+
+.block {
+    width: 100%;
+    height: 21.5625em;
+    border-radius: 1.25em;
+
+    position: relative;
+
+    display: block;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+
+    position: relative;
+    z-index: 1;
+}
+
+.box {
+    padding: 10px;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.list {
+    margin-top: auto;
+    margin-left: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.list_item {
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba($gray-color, 30%);
+    backdrop-filter: blur(10px);
+
+    @include font-tthoves-medium(12px, 1.2, -0.03em, rgba($gray-color, 80%));
+}
+
+.content {
+    padding: 20px 12px 16px;
+
+    display: block
+}
+
+.content_title {
+    @include font-tthoves-medium(18px, 1, -0.06em, $black-color);
+
+    display: block
+}
+
+.content_text {
+    margin-top: 8px;
+    @include font-tthoves-medium(12px, 1.2, -0.04em, $gray-darken-color);
+
+    display: block
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 7%);
+    }
+}

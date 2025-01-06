@@ -1,0 +1,100 @@
+/* Img */
+.img-fill {
+    @include imgCover;
+}
+
+.img-quality {
+    @include imgQuality;
+}
+
+/* Margin */
+
+.ml-auto {
+    margin-left: auto;
+}
+
+.mr-auto {
+    margin-right: auto;
+}
+
+.mt-auto {
+    margin-top: auto;
+}
+
+.mb-auto {
+    margin-bottom: auto;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.my-auto {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.m-auto {
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Other */
+
+.max-w-full {
+    max-width: 100%
+}
+
+.w-full {
+    width: 100%;
+}
+
+.max-h-full {
+    max-height: 100%
+}
+
+.h-full {
+    height: 100%;
+}
+
+.absolute-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, 0)
+}
+
+.text-overflow-line{
+    @for $i from 1 through 4 {
+        &-#{$i} {
+            @include textOverflowVertical($i);
+        }
+    }
+}
+
+.relative {
+    position: relative;
+}
+
+.z-1 {
+    z-index: 1;
+}
+
+.z-2 {
+    z-index: 2;
+}
+
+.z-3 {
+    z-index: 3;
+}
+
+.z-4 {
+    z-index: -4;
+}
+
+.z-5 {
+    z-index: 5;
+}

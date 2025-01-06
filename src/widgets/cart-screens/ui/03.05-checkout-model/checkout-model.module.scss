@@ -1,0 +1,62 @@
+.root {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba($gray-color, 60%);
+}
+
+.suptitle {
+    @include font-tthoves-medium(
+        14px,
+        1,
+        -0.03em,
+        rgba($gray-darken-color, 80%)
+    );
+    text-transform: uppercase;
+}
+
+.fields {
+    margin-top: 26px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.select_container {
+    background: $gray-light-color;
+
+    [data-select='value'] {
+        color: $black-color;
+    }
+}
+
+.select_dropdown {
+    background: $gray-light-color;
+}
+
+@include screen-xl {
+    .fields {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}
+
+@include darkThemeActive {
+    .root {
+        background: rgba($gray-color, 4%);
+    }
+
+    .select_container,
+    .select_dropdown {
+        background: #212121;
+    }
+
+    .select_dropdown {
+        [data-select='option'] {
+            color: $gray-color;
+            &:hover {
+                background: darken(#212121, 5%);
+            }
+        }
+    }
+}

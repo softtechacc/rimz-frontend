@@ -1,0 +1,562 @@
+{
+    "rims": "Rims",
+    "rimsCap": "Rims cap",
+    "cart": "Cart",
+    "catalog": "Catalog",
+    "new": "New",
+    "differentRimSize": "Different size rims",
+    "optional": "Optional",
+    "notRecommended": "Not recommended",
+    "moreInformation": "More information",
+
+    "modular": "Modular",
+    "monoblock": "Monoblock",
+    "allDesign": "All design",
+
+    "search": "Search",
+
+    "from": "From",
+    "to": "To",
+
+    "home": "Home",
+
+    "all": "All",
+
+    "prev": "Prev",
+    "next": "Next",
+
+    "pagination": {
+        "prev": "Prev",
+        "next": "Next"
+    },
+
+    "selected": "Selected",
+    "basic": "Basic",
+    "customColor": "Custom colors",
+    "fullscreen": "Full screen",
+
+    "set": "set",
+
+    "galleryInfo": "The photo is informative, additional options may be shown on the disk",
+
+    "pricePerSet": "Price per set",
+    "colors": "2 basic + 8 custom colors",
+
+    "buttons": {
+        "tryItOut": "Try it out",
+        "contactUs": "Contact us",
+        "customizeRims": "Customize Rims",
+        "select": "Select",
+        "learnMore": "Learn More",
+        "change": "Change",
+        "close": "Close",
+        "goToCatalog": "Go to catalog"
+    },
+
+    "case": {
+        "viewProject": "View project"
+    },
+
+    "theme": {
+        "lightMode": "Light mode",
+        "darkMode": "Dark mode"
+    },
+
+    "filters": {
+        "allRims": "All Rims",
+        "byCar": "By car",
+        "bySize": "By size",
+        "sorting": "Sorting",
+        "filter": "Filter",
+
+        "factoryRecommended": "Factory recommended",
+
+        "applyBtn": "Apply",
+
+        "mark": "Select a mark",
+        "model": "Car model",
+        "year": "Select a year",
+        "year_of_issue": "Year of issue",
+        "modification": "Modification",
+        "diameter": "Rims diameter",
+        "type": "Rims type",
+        "color": "Rims color",
+        "pcd": "PCD",
+        "width": "Width",
+        "et": "ET (Outreach)",
+        "different_width_wheels": "Different width wheels",
+
+        "popularModels": "Popular models",
+        "newProducts": "New products",
+        "recommendations": "Recommendations"
+    },
+
+    "contactForm": {
+        "title": "Need help choosing Rimz?",
+        "text": "Send a request and an expert from Rimz will contact you",
+        "name": "Name",
+        "email": "Email",
+        "message": "Message",
+        "sendBtn": "Send",
+        "privacyText": "By clicking the submit button, you consent to the processing of personal data in accordance with the",
+        "privacyPolicy": "Privacy Policy"
+    },
+
+    "breadcrumbs": {
+        "home": "Home",
+        "terms": "Terms",
+        "catalog": "Rims catalog",
+        "about": "About us",
+        "cases": "Our cases",
+        "casesDetail": "Detail project"
+    },
+
+    "services": {
+        "title": "Additional services",
+        "showAllServices": "See all services",
+        "data": [
+            {
+                "title": "Rims polishing",
+                "text": "Gives your rims a unique look, can be applied to individual elements of the rims",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Chrome plating",
+                "text": "Adds individuality and uniqueness to the car",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Brushing",
+                "text": "Hand sanding followed by covering with tinting varnish",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Branded plate",
+                "text": "Stainless steel branded plaque mounted on the rim of the wheel.",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Individual engraving",
+                "text": "Individual engraving of any words and symbols on the surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "False bolts",
+                "text": "Simulate a composite disk and add accents to the design of the model",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Anodizing",
+                "text": "Electroplating of the aluminum surface",
+                "price": "+$200.00"
+            },
+            {
+                "title": "Complex painting",
+                "text": "Multi-color painting, satin colors",
+                "price": "+$200.00"
+            }
+        ]
+    },
+
+    "menu": {
+        "discover": "Discover",
+        "nav": [
+            {
+                "name": "Disk catalog",
+                "image": "/img/menu/catalog.jpg",
+                "href": "/catalog"
+            },
+            {
+                "name": "Our cases",
+                "image": "/img/menu/cases.jpg",
+                "href": "/cases"
+            },
+            {
+                "name": "About us",
+                "image": "/img/menu/about.jpg",
+                "href": "/about"
+            }
+        ],
+        "subnav": [
+            {
+                "name": "Advantages",
+                "text": "The unique benefits of our company",
+                "href": "/#advantages"
+            },
+            {
+                "name": "Production",
+                "text": "How we manufacture rims",
+                "href": "/#production"
+            },
+            {
+                "name": "FAQ",
+                "text": "We'll answer any questions",
+                "href": "/#faq"
+            },
+            {
+                "name": "Contacts",
+                "text": "Online 24/7",
+                "href": "/about#contacts"
+            }
+        ]
+    },
+
+    "cartModal": {
+        "title": "Product has been added to cart",
+        "expectDelivery": "Expected delivery date of",
+        "additionalService": "Additional services",
+        "total": "Total",
+        "goToTheCart": "Go to the cart",
+        "placeAnOrder": "Place an order"
+    },
+
+    "priceNumbers": {
+        "1": "Price per set",
+        "2": "Price per two sets",
+        "3": "Price per three sets",
+        "4": "Price per four sets",
+        "5": "Price per five sets"
+    },
+
+    "map": {
+        "ourOffice": "Our office",
+        "viewOnMap": "View on map",
+        "selected": "Selected",
+        "openOffice": "The office is open"
+    },
+
+    "header": {
+        "searchRims": "Search Rims",
+        "nav": [
+            { "name": "Rims catalog", "href": "/catalog" },
+            { "name": "About us", "href": "/about" },
+            { "name": "Our cases", "href": "/cases" },
+            { "name": "Contact us", "href": "#contact-us" },
+            { "name": "FAQ", "href": "/#faq" }
+        ],
+        "craftLab": "Craft Lab"
+    },
+
+    "footer": {
+        "text": "Any questions? Need help with making your choice? Get in touch with our team of experts, and we will select the perfect wheels for your vehicle.",
+        "nav": [
+            {
+                "title": "Lorem 1",
+                "links": [
+                    { "name": "About us", "href": "/about" },
+                    { "name": "Advantages", "href": "/#advantages" },
+                    { "name": "Production", "href": "/#production" },
+                    { "name": "FAQ", "href": "/#faq" }
+                ]
+            },
+            {
+                "title": "Lorem 2",
+                "links": [
+                    { "name": "Payment", "href": "/#faq-payment" },
+                    { "name": "Delivery", "href": "/#faq-delivery" },
+                    { "name": "Returns", "href": "/#faq-returns" },
+                    { "name": "Contacts", "href": "/about#contacts" }
+                ]
+            }
+        ],
+        "copyright": "© Copyright Rimz 2024",
+        "securityPolicy": "Information Security Policy",
+        "securityPolicyMob": "Security Policy",
+        "cookiePolicy": "Cookie policy",
+        "termsCondition": "Terms & Conditions",
+        "info": "Information",
+        "scrollToTop": "Back to the top"
+    },
+
+    "homePage": {
+        "meta": {
+            "title": "Rimz.me - Custom Forged Wheel Design for Your Unique Style",
+            "description": "Explore exceptional custom forged wheel designs that blend artistry and performance. Transform your ride with custom forged wheels that make a statement. Order today and elevate your automotive experience!"
+        },
+        "hero": {
+            "title": "Custom forged wheel design",
+            "text": "Ability to design and manufacture your own fully forged alloy wheel set",
+            "ourCases": "Our cases"
+        },
+        "form": {
+            "suptitle": "Lorem Ipsum",
+            "title": "Rims selection",
+            "search": "Search",
+            "text": "If you have any problems, you can",
+            "contactUs": "Contact Us"
+        },
+        "trusted": {
+            "title": "Trusted Industry Connections"
+        },
+        "about": {
+            "suptitle": "About us",
+            "text": "Our forged wheels are manufactured using advanced technology and high-quality material to ensure they are lightweight, durable and stylish.",
+            "small_text": "Choose from 550 wheel models"
+        },
+        "advantages": {
+            "suptitle": "Our advantages",
+            "title": "Lorem ipsum dolor sit amet",
+            "data": [
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "Unleash the full potential of your vehicle with alloy wheels designed for high speeds. Guaranteed quality, durability and reliability.",
+                    "name": "Quality"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "On our website, you can choose your vehicle model, select the wheels models and try them on in 360°. This will help you make the right choice before purchasing.",
+                    "name": "Interactive"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "If your vehicle is under warranty, our forged wheels will help you keep it valid.",
+                    "name": "Warranty"
+                },
+                {
+                    "suptitle": "top 5 lorem ipsum",
+                    "text": "There are 550 designs available in our catalogue and a unique opportunity to create a unique design. Our 3D artists and technologists can create a unique design based on your order. We implement any of your ideas and wishes, bringing them to life.",
+                    "name": "All Designs"
+                }
+            ]
+        },
+        "product": {
+            "suptitle": "Our product",
+            "title": "Certified production of Rimz forged wheels",
+            "text": "We strive to fulfil any of your ideas and wishes",
+            "from": "From"
+        },
+        "circles": {
+            "title": "Lorem ipsum dolor sit amet amet sit dolor ipsum lorem"
+        },
+        "case": {
+            "projects": "projects",
+            "title": "Our cases",
+            "viewAllCases": "View all cases",
+            "viewProject": "View project"
+        },
+        "customization": {
+            "workshop": "Workshop",
+            "title": "Customization studio",
+            "suptitle": "Select forged wheels and specify colour",
+            "personalization": "Personalization"
+        },
+        "highTech": {
+            "suptitle": "High-Tech Forging Process",
+            "text": "Rimz is a company that produces forged wheels made entirely in-house",
+            "data": [
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Design",
+                    "subtitle": "Choose your wheels from our catalogue or leave a request",
+                    "text": "Browse our catalogue and find the perfect wheels for your vehicle. If you need advice, please leave a request. You can also contact us by phone +371 20 708 708, or via WhatsApp, Telegram, and we will help you."
+                },
+                {
+                    "media": "/media/rim-dev.mp4",
+                    "duration": 5500,
+                    "title": "Development",
+                    "subtitle": "We will contact you",
+                    "text": "Turn your ideas into reality. We have a huge range of wheels available, over 550 designs. If you have a unique idea, we can bring it to life. We are confident that you will definitely find your next set of forged wheels in our catalogue."
+                },
+                {
+                    "media": "/img/home/high-tech.jpg",
+                    "title": "Easy ordering process",
+                    "subtitle": "We will place your order",
+                    "text": "We will process your order and proceed to fulfil it."
+                }
+            ]
+        },
+        "faq": {
+            "title": "Frequently Asked Question"
+        }
+    },
+
+    "aboutPage": {
+        "hero": {
+            "title": "About Rimz",
+            "text": "We specialize in producing the highest quality forged wheels. Our experience and commitment to innovation allow us to create products that combine superior performance with stylish design. We offer a unique solution for your vehicle.",
+            "explore": "Explore"
+        },
+        "about": {
+            "suptitle": "About us",
+            "text": "Our experience and commitment to innovation allow us to create products that combine superior performance with stylish design",
+            "tags": ["Global Reach", "Unrivaled Quality", "Expert Support"],
+            "slogan": {
+                "title": "Rimz, where quality meets variety",
+                "text": "We are proud to offer the best forged wheels on the market. Our experience and passion for quality provide unrivalled products for your vehicle.",
+                "title_2": "WE MANUFACTURE FORGED WHEELS",
+                "text_2": "Choose from 550 wheel models and try them on in the 360°-constructor, or order your unique custom design. With years of experience and commitment to quality, we offer our customers the best forged wheels. Our mission is to provide the customer with a top-class product where they can add extra features and visually enhance their vehicle with forged wheels combining exceptional speed performance, quality and durability, reliability and stunning appearance."
+            }
+        },
+        "team": {
+            "suptitle": "Our Team",
+            "title": "Get to know the people that get it all done",
+            "text": "At our main office, our devoted team works ceaselessly to enhance our online presence and ensure the best possible customer experience",
+            "bottom_text": "We maintain relationships with over 500 suppliers to ensure that we can provide our customers with the latest and greatest products from the most reliable sources",
+            "data": [
+                {
+                    "name": "Hugo Sans",
+                    "position": "Founder",
+                    "img": "/img/about/team-1.jpg"
+                },
+                {
+                    "name": "Kwame Mbeki",
+                    "position": "Customization Specialist",
+                    "img": "/img/about/team-2.jpg"
+                },
+                {
+                    "name": "Matteo Dubois",
+                    "position": "Customer Experience Manager",
+                    "img": "/img/about/team-3.jpg"
+                }
+            ]
+        },
+        "trusted": {
+            "title": "Trusted Industry Connections"
+        },
+        "contact": {
+            "title": "Our main address",
+            "ourOffice": "Our office"
+        }
+    },
+
+    "notFoundPage": {
+        "notFound": "Page not found",
+        "text": "Sorry, this page may have been deleted or moved to a different address",
+        "goToMain": "Go to main page"
+    },
+
+    "searchPage": {
+        "resultsFor": "Results for"
+    },
+
+    "casesPage": {
+        "page": "Our cases",
+
+        "projects": "Projects",
+        "previousProject": "Previous project",
+        "nextProject": "Next project"
+    },
+
+    "catalogPage": {
+        "meta": {
+            "title": "Rimz Me Forged Wheels – Lightweight and Durable. – Rimz | rimz.me",
+            "description": "Forged wheels for all brands of cars"
+        },
+        "page": "Rims catalog",
+
+        "title": "Forged rims",
+        "products": "products",
+        "text": "Specify a specific type and size in the selection of forged wheels by parameters",
+
+        "tenColors": "10+ Colors"
+    },
+
+    "productPage": {
+        "meta": {
+            "title": "Rimz Me Forged Wheels – Lightweight and Durable. – Rimz | rimz.me",
+            "description": "Exquisite and durable premium forged wheels for your car. The excellent combination of design and high functionality makes these forged wheels the perfect choice. Available diameters: R18, R19, R20, R21, R22, R23, R24"
+        },
+        "page": "Rims catalog",
+        "description_content": "Exquisite and durable premium forged wheels for your car. The excellent combination of design and high functionality makes these forged wheels the perfect choice.",
+        "haveQuestion": " HAVE A QUESTION? Write <a target='_blank' href='https://wa.me/37120708708'>WhatsApp +37120708708</a>",
+        "description": "Description",
+        "available": "Available",
+        "contactText": "If there are any difficulties, you can",
+        "contactUs": "Сontact us",
+        "addToCart": "Add to cart",
+        "parameters": "Rims parameters",
+        "diameters": "Available diameters",
+        "colorPalette": "Available color palette",
+        "colorPaletteText": "In addition to the 2 base colors, there is an option to paint the disc in 8 custom colors",
+        "baseColor": "Base color",
+
+        "forgedCaps": "Rims forged caps",
+        "popularRims": "Popular rims"
+    },
+
+    "cartPage": {
+        "orderSent": "Order sent",
+        "rimsCatalog": "Rims catalog",
+        "page": "Shopping Cart",
+        "items": "item(s)",
+        "yourOrder": "Your order",
+        "checkoutPayment": "Checkout & Payment",
+        "code": "Code",
+        "deleteOrder": "Delete order",
+        "summary": "Summary",
+        "itemForTotal": "item(s) for a total",
+        "shippingCosts": "Shipping costs",
+        "total": "Total",
+        "continueOrdering": "Continue ordering",
+        "specifyCar": "Please specify your car model",
+        "placeAnOrder": "Place an order",
+        "needHelp": "Need help? Please <a href=\"#\" target=\"_blank\">Contact Us</a>",
+        "terms": "By clicking on the button, you agree to the <a href=\"/terms\" target=\"_blank\">Terms and Conditions of data processing</a> and the <a href=\"/terms\" target=\"_blank\">Terms and Conditions of Sale</a>",
+        "completeFields": "Please complete the fields below",
+        "payMethod": "Please select a payment method",
+        "contactInformation": "Contact Information",
+        "shippingMethod": "Please select a shipping method",
+        "shippingAddress": "Shipping address",
+        "pickupInStore": "Pick up in store",
+        "transportationCompany": "Transportation company",
+        "courierDelivery": "Courier delivery",
+        "changeStoreBtn": "Change store",
+        "cardDetails": "Card Details",
+        "physicalPerson": "Physical person",
+        "legalEntity": "Legal entity",
+        "creditCard": "Credit card",
+        "payByBank": "Pay by bank",
+        "byCardOrCash": "By card or cash",
+        "firstname": "First name",
+        "email": "Email",
+        "inStorePayment": "In-store payment",
+        "cardNumber": "Card number",
+        "cardholderName": "Cardholder’s name",
+        "date": "Date (MM/YY)",
+        "cvv": "CVV/CVC",
+        "redirect": "You’ll will be redirected to the payment page after order review",
+        "provideEmail": "Please provide your email address so that we can send you an invoice",
+        "getAnInvoice": "Get an invoice",
+        "tin": "TIN (Taxpayer Identification Number)",
+        "psrn": "PSRN (Principal State Registration Number)",
+        "bic": "BIC (Bank Identification Code)",
+        "accountNumber": "Account number",
+        "reverseInvoice": "Reverse invoice",
+        "companyName": "Company name",
+        "companyNumber": "Company registration number",
+        "companyEmail": "Company email",
+        "companyAddress": "Company address",
+        "comment": "Comment"
+    },
+
+    "customization": {
+        "nothing": "There's nothing",
+        "capsNotSelected": "Rims forged caps not selected",
+        "rimNotSelected": "Rims not selected",
+        "selectType": "Select the Rims type",
+        "selectedRims": "Selected rims",
+        "selectedRimsCap": "Selected rims forged cap",
+        "purchase": "Purchase",
+        "totalValue": "Total value"
+    },
+
+    "invoice": {
+        "title": "Invoice",
+        "issue_date": "Issue date",
+        "due_date": "Due date",
+        "currency": "Currency",
+        "phone": "Phone",
+        "details": "Invoice details",
+        "qty": "Qty",
+        "description": "Description",
+        "price": "Price",
+        "amount": "Amount",
+        "shippingCosts": "Shipping costs",
+        "tax": "Tax",
+        "total": "Total",
+        "toPay": "To pay",
+        "payNow": "Pay now",
+        "downloadPdf": "Download PDF",
+        "emailed": "Your invoice has also been emailed"
+    }
+}

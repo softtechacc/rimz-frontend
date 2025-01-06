@@ -1,0 +1,50 @@
+.root {
+    display: flex;
+    gap: 12px;
+}
+.color {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    &.active {
+        outline: 1px solid $black-color;
+        outline-offset: 3px;
+    }
+}
+.color_default {
+    background: rgba($black-color, 6%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    svg {
+        width: 24px;
+        height: 24px;
+        fill: $black-color;
+        stroke: $black-color;
+    }
+}
+
+@include darkThemeActive {
+    .color {
+        &.active {
+            outline-color: $gray-color;
+        }
+    }
+    .color_default {
+        background: rgba($gray-color, 10%);
+        svg {
+            fill: $gray-color;
+            stroke: $gray-color;
+        }
+    }
+}
+
+@include screen-lg {
+    .root {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,106 @@
+.root {
+    position: relative;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    @include font-tthoves-medium(13px, 1.4);
+    letter-spacing: -.01em;
+    color: $black-color;
+
+    svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        stroke: $black-color;
+    }
+}
+
+.menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 4px);
+    min-width: 100%;
+    width: fit-content;
+
+    padding: 14px 20px;
+    border-radius: 12px;
+    background: #EBE9EB;
+
+    box-shadow: 3px 3px 10px rgba($black-color, 3%);
+}
+
+.option {
+    padding: 6px 0;
+    
+    @include font-tthoves-medium(13px, 1.2);
+    color: $black-color;
+    letter-spacing: -.01em;
+    opacity: 0.3;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    justify-content: space-between;
+    white-space: nowrap;
+
+    &Active {
+        opacity: 1;
+    }
+}
+
+.option_tick {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    stroke: $black-color;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    .option {
+        opacity: .7;
+        color: $gray-darken-color;
+
+        &Active {
+            opacity: 1;
+            color: $black-color;
+            cursor: default;
+        }
+    }
+}
+
+@include darkThemeActive {
+    .list {
+        .optionActive {
+            color: $gray-color;
+        }
+    }
+    .button {
+        color: $gray-color;
+        svg {
+            stroke: $gray-color;
+        }
+    }
+    .menu {
+        background: rgba($gray-color, 5%);
+        backdrop-filter: blur(30px);
+    }
+    .option {
+        color: rgba($gray-darken-color, 70%);
+
+        &Active {
+            color: rgba($gray-color, 80%);
+
+            svg {
+                stroke: $gray-color;
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+.root {
+}
+
+.title {
+    @include font-tthoves-medium(20px, 1);
+    letter-spacing: -0.04em;
+    color: $black-color;
+}
+
+.inputs {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.diameter {
+    padding: 21px;
+    border-radius: 14px;
+    background: rgba($gray-color, 60%);
+
+    @include font-tthoves-medium(16px, 1);
+    letter-spacing: -.03em;
+    color: $black-color;
+
+    &:disabled {
+        opacity: .5;
+    }
+
+    &Active {
+        background: $black-color;
+        color: $gray-color;
+    }
+}
+
+@include darkThemeActive {
+    .diameter {
+        background: rgba($gray-color, 6%);
+        color: $gray-color;
+
+        &Active {
+            background: $gray-color;
+            color: $black-color;
+        }
+    }
+}
+
+@include screen-md {
+    .inputs {
+        max-width: 624px;
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

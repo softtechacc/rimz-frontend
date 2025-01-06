@@ -1,0 +1,154 @@
+@include darkThemeActive {
+    .select_container {
+        background: #181818;
+    }
+    .select_dropdown {
+        background: #181818;
+    }
+    .select_value {
+        color: $gray-color;
+    }
+    .select_option {
+        color: $gray-color;
+
+        &:hover {
+            background: darken(#181818, 5%);
+        }
+    }
+}
+
+.root {
+    padding-top: 26px;
+    padding-bottom: 12px;
+}
+
+.header {
+    margin-top: 62px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.projects {
+    padding: 14px 16px;
+    border-radius: 40px;
+    border: 1px solid rgba(#8d8d8d, 50%);
+
+    text-transform: uppercase;
+
+    @include font-tthoves-medium(10px, 1);
+    color: $gray-darken-color;
+}
+
+.header_row {
+    margin-top: 24px;
+    width: 100%;
+}
+
+.title {
+    @include font-tthoves-medium(42px, 1);
+    letter-spacing: -0.04em;
+
+    @include textGradient(
+        linear-gradient(165deg, $black-color, rgba($black-color, 0%) 200%)
+    );
+}
+
+.filters {
+    width: 100%;
+    margin-top: 32px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.select_container {
+    min-height: 57px;
+}
+
+.select_dropdown {
+    max-height: 300px;
+    overflow: auto;
+}
+
+.select_opt,
+.select_val {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    @include font-tthoves-medium(500, 12px, 1, $black-color);
+
+    img {
+        width: 14px;
+        height: 14px;
+        flex-shrink: 0;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+
+.select_opt {
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:hover {
+        background: rgba($black-color, 5%);
+    }
+}
+
+@include darkThemeActive {
+    .select_opt,
+    .select_val {
+        color: $gray-color;
+
+        img {
+            filter: invert(1)
+        }
+    }
+
+    .select_opt {
+
+        &:hover {
+            background: rgba($gray-color, 5%);
+        }
+    }
+}
+
+@include screen-sm {
+    .title {
+        font-size: 52px;
+    }
+}
+
+@include screen-md {
+    .header_row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+    .filters {
+        margin-top: 0;
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+@include screen-lg {
+    .root {
+        padding-bottom: 21px;
+    }
+
+    @include -screenHeight(728px) {
+        .root {
+            padding-top: 12px;
+        }
+
+        .header {
+            margin-top: 36px;
+        }
+    }
+}

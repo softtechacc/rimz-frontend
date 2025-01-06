@@ -1,0 +1,132 @@
+.wrapper {
+    // display: flex;
+}
+
+.bodyPalette {
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.wheelPalette {
+    margin-bottom: 24px;
+}
+
+.selected {
+    margin-top: 4px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar {
+    margin-top: 32px;
+}
+
+@include screen-lg {
+    .main {
+        position: relative;
+    }
+
+    .bodyPalette {
+        z-index: 3;
+        margin: 0;
+        position: absolute;
+        left: 42px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .wheelPalette {
+        margin: 0;
+        z-index: 3;
+        position: absolute;
+        right: 42px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .selected {
+        position: absolute;
+        z-index: 3;
+        left: 16px;
+        bottom: 16px;
+        margin-top: 0;
+
+        flex-direction: row;
+        gap: 28px;
+    }
+}
+
+@include screen-xl {
+    .root,
+    .root > :global(.container),
+    .main,
+    .sidebar,
+    .sidebar_inner {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+    }
+
+    .fullscreenBtn {
+        position: absolute;
+        right: 32px;
+        top: 32px;
+        z-index: 3;
+
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        @include font-tthoves-medium(12px, 1, -0.05em, $gray-darken-color);
+
+        svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            stroke: $gray-darken-color;
+        }
+    }
+
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-grow: 1;
+        padding-bottom: 20px;
+
+        &.fullscreen {
+            .main {
+                max-width: 100%;
+                width: 100%;
+            }
+
+            .sidebar {
+                width: 0px;
+                max-width: 0px;
+            }
+        }
+    }
+
+    .main {
+        width: calc(100% - 298px);
+        max-width: calc(100% - 298px);
+        transition: 800ms ease;
+        transition-property: max-width, width;
+    }
+
+    .sidebar {
+        margin-top: 0;
+        width: 288px;
+        max-width: 288px;
+        flex-shrink: 0;
+        transition: 800ms ease;
+        transition-property: max-width, width;
+        overflow: hidden;
+    }
+
+    .sidebar_inner {
+        width: 288px;
+        flex-shrink: 0;
+    }
+}

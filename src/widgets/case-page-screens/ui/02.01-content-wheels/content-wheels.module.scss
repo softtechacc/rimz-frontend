@@ -1,0 +1,55 @@
+.root {
+    padding: 142px 0 100px;
+    overflow: hidden;
+}
+
+.swiper {
+    overflow: visible;
+    padding: 0 50px;
+}
+
+.swiper_slide {}
+
+.image {
+    height: 89vw;
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+}
+
+@include screen-lg {
+    .images {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: space-between;
+
+        &_item {
+            border-radius: 20px;
+            height: 460px;
+            object-fit: cover;
+            object-position: center;
+
+            &:nth-child(1),
+            &:nth-child(3) {
+                margin-top: 80px;
+            }
+        }
+    }
+}
+
+@include screen-xxl {
+    .images {
+        gap: 42px;
+
+        &_item {
+            height: 580px;
+
+            &:nth-child(1),
+            &:nth-child(3) {
+                margin-top: 140px;
+            }
+        }
+    }
+}

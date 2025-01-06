@@ -1,0 +1,61 @@
+.root {
+}
+
+.title {
+    @include font-tthoves-medium(20px, 1);
+    letter-spacing: -.04em;
+    color: $black-color;
+}
+
+.inputs {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 6px;
+}
+
+.inputs_item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+// @include screen-md {
+//     .inputs {
+//         grid-template-columns: repeat(3, 1fr);
+//     }
+// }
+
+@include screen-xl {
+    .inputs {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 560px;
+    }
+}
+
+// @include screen-xxxl {
+//     .inputs {
+//         grid-template-columns: repeat(4, 1fr);
+//     }
+// }
+
+@include darkThemeActive {
+    .select_container {
+        background: rgba($gray-color, 7%);
+
+        [data-select="value"] {
+            color: $gray-color;
+        }
+    }
+    .select_dropdown {
+        background: #181818;
+
+        [data-select="option"] {
+            color: $gray-color;
+
+            &:hover {
+                background: darken(#181818, 5%);
+            }
+        }
+    }
+}

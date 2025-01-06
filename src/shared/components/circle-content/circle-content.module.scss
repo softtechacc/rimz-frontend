@@ -1,0 +1,18 @@
+.circle {
+    padding-bottom: 100%;
+    border-radius: 50%;
+    border: 1px solid rgba($gray-color, 15%);
+    background: transparent;
+
+    position: relative;
+}
+
+.content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+}

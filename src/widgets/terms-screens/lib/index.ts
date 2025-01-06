@@ -1,0 +1,1 @@
+export { termsData } from './data'

@@ -1,0 +1,132 @@
+@include darkThemeActive {
+    .info_item {
+        color: $gray-color;
+        border-color: rgba($gray-darken-color, 30%);
+
+        &_name {
+            background: $gray-color;
+            color: $black-color;
+            border: none;
+        }
+    }
+}
+
+.root {
+    position: relative;
+}
+
+.image {
+    height: 300px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+
+    position: relative;
+    z-index: 1;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 24px auto 0;
+    width: 100%;
+    max-width: 340px;
+}
+
+.info_item {
+    padding: 14px 16px;
+    border-radius: 42px;
+    border: 1px solid rgba(#8d8d8d, 30%);
+
+    @include font-tthoves-medium(13px, 1);
+    letter-spacing: -0.04em;
+    color: $black-color;
+
+    text-transform: uppercase;
+
+    &_name {
+        background: $black-color;
+        border: none;
+        color: $gray-color;
+    }
+}
+
+@include screen-sm {
+    .image {
+        height: 480px;
+    }
+}
+
+@include screen-md {
+    .image {
+        height: 580px;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: 2;
+            background: rgba(#0B0B0B, 20%);
+            border-radius: inherit;
+        }
+    }
+
+    .info {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 3;
+
+        max-width: 100%;
+        padding: 0 30px;
+    }
+
+    .info_item {
+        @include font-tthoves-demibold(11px, 1.2);
+        letter-spacing: -.01em;
+        border-color: $gray-color;
+        color: $gray-color;
+
+        &_name {
+            background: $gray-color;
+            color: $black-color;
+        }
+
+        &:nth-child(1) {
+            order: 1;
+        }
+        &:nth-child(2) {
+            order: 2;
+        }
+        &:nth-child(3) {
+            order: 4;
+        }
+        &:nth-child(4) {
+            order: 3;
+        }
+        &:nth-child(5) {
+            order: 5;
+        }
+    }
+}
+
+@include screen-lg {
+    .image {
+        border-radius: 24px;
+        height: 680px;
+    }
+}
+
+@media screen and (min-height: 820px) {
+    .image {
+        height: 780px;
+    }
+}

@@ -1,0 +1,257 @@
+.root {
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    overflow: auto;
+    background: $gray-light-color;
+    padding: 16px;
+    padding-top: 32px;
+}
+
+.head {
+    margin-top: 32px;
+}
+
+.head_buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.head_btn {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba($black-color, 5%);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    text-align: left;
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: default;
+    }
+
+    &.active {
+        background: $black-color;
+
+        .head_btn_value {
+            color: $gray-color;
+        }
+    }
+}
+
+.head_btn_left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.head_btn_title {
+    @include font-tthoves-medium(10px, 1, -0.03em, $gray-darken-color);
+    text-transform: uppercase;
+}
+
+.head_btn_value {
+    @include font-tthoves-medium(13px, 1, -0.03em, $black-color);
+}
+
+.head_btn_mark {
+    width: 10px;
+    height: 10px;
+    fill: $gray-darken-color;
+    flex-shrink: 0;
+}
+
+.content {
+    margin-top: 24px;
+    padding: 16px;
+    border-radius: 24px;
+    background: rgba($gray-color, 60%);
+}
+
+/* Years */
+
+.years {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.years_item {
+    padding: 12px;
+    min-height: 45px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(13px, 1, -0.03em, rgba($black-color, 70%));
+    text-align: center;
+}
+
+/* Brands */
+
+.brands {
+    padding: 16px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 16px;
+}
+
+.brands_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    @include font-tthoves-medium(11px, 1, -0.04em, rgba($black-color, 50%));
+    text-align: center;
+
+    img {
+        width: 76px;
+        height: 40px;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+
+/* Models & Generations */
+.models {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 10px;
+}
+
+.models_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+
+    @include font-tthoves-medium(11px, 1.1, -0.04em, rgba($black-color, 50%));
+    text-align: center;
+
+    img {
+        max-width: 100px;
+        height: 46px;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+
+.wheel {
+    width: 125px;
+    height: 125px;
+    margin: auto;
+
+    img {
+        width: 100%;
+        height: 100%;
+        animation: rotationWheel 10s linear infinite;
+    }
+}
+
+@include darkThemeActive {
+    .root {
+        background: #0B0B0B;
+    }
+    .head_btn {
+        background: rgba($gray-color, 7%);
+        &.active {}
+    }
+    .head_btn_value {
+        color: $gray-color;
+    }
+    .content {
+        background: rgba($gray-color, 7%);
+    }
+    .years_item {
+        background: rgba($gray-color, 7%);
+        color: rgba($gray-color, 70%);
+    }
+    .brands_item {
+        color: $gray-color;
+        img {
+            filter: invert(1);
+        }
+    }
+    .models_item {
+        color: $gray-color;
+    }
+
+    @include screen-lg {
+        .root {
+            background: #282828;
+        }
+    }
+}
+
+@keyframes rotationWheel {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@include screen-lg {
+    .root {
+        border-radius: 24px;
+        max-width: 622px;
+        width: 100%;
+        position: absolute;
+        inset: auto;
+        z-index: 5;
+        left: 16px;
+        bottom: 16px;
+    }
+
+    .years {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .head {
+        margin-top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .closeBtn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        @include font-tthoves-medium(12px, 1, -.05em, $gray-darken-color);
+
+        svg {
+            width: 9px;
+            height: 9px;
+            flex-shrink: 0;
+            stroke: $gray-darken-color;
+        }
+    }
+
+    .head_buttons {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 420px;
+    }
+
+    .brands {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .content {
+        max-height: 500px;
+        overflow: auto;
+    }
+
+    .models {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

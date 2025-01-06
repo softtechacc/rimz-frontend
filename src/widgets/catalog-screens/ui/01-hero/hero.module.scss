@@ -1,0 +1,101 @@
+@include darkThemeActive {
+    .products {
+        background: rgba($gray-color, 10%);
+        color: $gray-color;
+    }
+}
+
+.header {
+    margin-top: 58px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 52px;
+}
+
+.header_left {
+}
+
+.header_right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.header_row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.title {
+    @include font-tthoves-medium(42px, 1.15);
+    letter-spacing: -0.05em;
+}
+
+.products {
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba($black-color, 5%);
+
+    @include font-tthoves-medium(12px, 1.4);
+    letter-spacing: -0.01em;
+    color: $black-color;
+}
+
+.text {
+    margin-top: 15px;
+
+    @include font-tthoves-normal(13px, 1.4);
+    letter-spacing: -0.03em;
+    color: $gray-darken-color;
+}
+
+.filters {
+    margin-top: 40px;
+}
+
+@include screen-sm {
+    .header_row {
+        align-items: center;
+    }
+
+    .title {
+        font-size: 52px;
+    }
+
+    .products {
+        transform: translateY(6px);
+    }
+
+    .text {
+        font-size: 15px;
+    }
+}
+
+@include screen-lg {
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 16px;
+
+        padding-bottom: 24px;
+        border-bottom: 1px solid rgba($black-color, 15%);
+    }
+
+    @include -screenHeight(728px) {
+        .header {
+            margin-top: 30px;
+        }
+    }
+    @include -screenHeight(600px) {
+        .header {
+            margin-top: 16px;
+        }
+        .title {
+            font-size: 44px;
+        }
+    }
+}

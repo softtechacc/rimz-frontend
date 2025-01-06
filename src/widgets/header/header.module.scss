@@ -1,0 +1,277 @@
+:global(html.dark-theme) .header,
+.header.dark {
+    .logoBtn {
+        .logo_light {
+            display: none;
+        }
+
+        .logo_dark {
+            display: block;
+        }
+    }
+
+    .cartBtn {
+        background: $gray-color;
+        color: $black-color;
+    }
+
+    .burgerBtn {
+        &::after,
+        &::before {
+            background: $gray-color;
+        }
+    }
+
+    @include screen-sm {
+        .searchBtn {
+            color: $gray-color;
+
+            svg {
+                stroke: $gray-color;
+            }
+        }
+    }
+
+    @include screen-md {
+        .header:hover {
+            .nav_item:not(._active) {
+                background: rgba($gray-color, 20%);
+            }
+        }
+        .nav_item {
+            background: rgba($gray-color, 15%);
+            color: $gray-color;
+
+            &:not(._active):hover {
+                background: rgba($gray-color, 5%) !important;
+            }
+
+            &._active {
+                background: $gray-color;
+                color: $black-color;
+            }
+        }
+    }
+}
+
+@include darkThemeActive {
+    .search {
+        background: $black-light-color;
+    }
+}
+
+.header {
+    padding: 18px 0;
+
+    position: relative;
+
+    &.searchActive {
+        .search {
+            transform: translateY(0);
+        }
+    }
+}
+
+.search {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: $gray-light-color;
+    transform: translateY(-100%);
+    z-index: 50;
+
+    display: flex;
+    align-items: center;
+
+    transition: transform 0.2s ease;
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logoBtn {
+    width: 86px;
+    flex-shrink: 0;
+
+    img {
+        width: 100%;
+    }
+
+    .logo_dark {
+        display: none;
+    }
+
+    .logo_light {
+        display: block;
+    }
+}
+
+.burgerBtn {
+    margin-left: auto;
+    width: 32px;
+    height: 32px;
+    position: relative;
+
+    &::before,
+    &::after {
+        content: '';
+        display: block;
+        width: 100%;
+        height: 2px;
+        border-radius: 2px;
+        background: $black-color;
+        position: absolute;
+        left: 0;
+    }
+
+    &::before {
+        top: 50%;
+        transform: translateY(-3px);
+    }
+
+    &::after {
+        top: 50%;
+        transform: translateY(3px);
+    }
+}
+
+.cartBtn {
+    text-transform: capitalize;
+    white-space: nowrap;
+
+    background: rgba($black-color, 5%);
+    border: 1px solid rgba($black-color, 10%);
+
+    &:disabled {
+        border-color: rgba($black-color, 20%);
+        opacity: 0.7;
+        cursor: default;
+    }
+}
+
+.craftLabBtn {
+    margin-left: -14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #8a45d4;
+    white-space: nowrap;
+
+    @include font-tthoves-medium(12px, 1);
+    color: $gray-color;
+
+    img {
+        width: 13px;
+        height: 13px;
+        flex-shrink: 0;
+    }
+}
+
+@include screen-sm {
+    .searchBtn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+
+        @include font-tthoves-medium(13px, 1.4);
+        letter-spacing: -0.02em;
+        // color: $gray-darken-color;
+        color: $black-color;
+
+        svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            // stroke: #8d8d8d;
+            stroke: $black-color;
+        }
+    }
+}
+
+@include screen-md {
+    .header {
+        &:hover {
+            .nav_item:not(._active) {
+                background: rgba($black-color, 10%);
+            }
+        }
+    }
+
+    .burgerBtn {
+        transform: translateY(-2px);
+    }
+
+    .nav {
+        display: flex;
+        flex-flow: row wrap;
+        height: 33px;
+        overflow: hidden;
+        gap: 10px;
+    }
+
+    .nav_item {
+        white-space: nowrap;
+        height: 33px;
+        padding: 6px 14px;
+        border-radius: 12px;
+        background: rgba($black-color, 5%);
+
+        display: flex;
+        align-items: center;
+
+        cursor: pointer;
+
+        backdrop-filter: blur(35px);
+
+        @include font-tthoves-medium(12px, 1.4);
+        letter-spacing: -0.01em;
+        color: #8d8d8d;
+
+        transition: background 0.2s ease;
+
+        &:not(._active):hover {
+            background: rgba($black-color, 2%) !important;
+        }
+
+        &._active {
+            background: $black-color;
+            color: $gray-color;
+        }
+    }
+}
+
+@include screen-lg {
+    .header {
+        padding: 24px 0;
+    }
+    .wrapper {
+        gap: 24px;
+    }
+
+    .nav {
+        margin-left: 46px;
+    }
+
+    .searchBtn {
+        margin-left: 12px;
+    }
+}
+
+@include screen-xl {
+    .burgerBtn {
+        margin-left: 0;
+    }
+
+    .locale {
+        margin-left: auto;
+    }
+}
